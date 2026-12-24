@@ -1,7 +1,16 @@
-<p align="center">
-  <img src="./assets/github-profile-banner.svg" alt="Akhil Senthil - AI Enthusiast | Software Developer | CSE Undergraduate" width="100%" />
-</p>
+<a href="https://akhil-696-portfolio.vercel.app/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/summit-mobile.svg">
+    <img src="./assets/summit.svg" width="100%" alt="Akhil Senthil — AI/ML Researcher &amp; Full-Stack Developer">
+  </picture>
+</a>
 
+<p align="center">
+  <a href="https://akhil-696-portfolio.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://akhil-696-portfolio.vercel.app/akhil-senthil-resume.pdf">Résumé</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/akhil-senthil-430b6a317">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:akhilsenthil696@gmail.com">Email</a>
+</p>
 <div align="center">
 
 <!-- Custom Badges -->
