@@ -6,221 +6,88 @@
 </a>
 
 <p align="center">
-  <a href="https://akhil-696-portfolio.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://akhil-696-portfolio.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
   <a href="https://akhil-696-portfolio.vercel.app/akhil-senthil-resume.pdf">Résumé</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/akhil-senthil-430b6a317">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:akhilsenthil696@gmail.com">Email</a>
 </p>
-<div align="center">
 
-<!-- Custom Badges -->
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-2563eb?style=for-the-badge&logo=deeplearning.ai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Software%20Engineering-7c3aed?style=for-the-badge&logo=codeforces&logoColor=white"/>
-<img src="https://img.shields.io/badge/Embedded%20Systems-0891b2?style=for-the-badge&logo=arduino&logoColor=white"/>
-<img src="https://img.shields.io/badge/Amrita%20University-059669?style=for-the-badge&logo=gradle&logoColor=white"/>
+I’m **Akhil**, a computer science undergraduate at Amrita Vishwa Vidyapeetham in Coimbatore, India. I build machine learning tools and the software around them. In the lab and on the web, I keep asking the same question. **How can someone tell when a model is wrong?**
 
-</div>
+I’m open to **AI/ML and software engineering internships** and research collaborations. [Get in touch](mailto:akhilsenthil696@gmail.com).
 
-<!-- Custom Divider -->
-<div style="height: 3px; background: linear-gradient(90deg, #2563eb, #7c3aed, #0891b2); border-radius: 2px; margin: 20px 0;"></div>
+## Selected projects
 
-<!-- ABOUT + CURRENT WORK side by side -->
-<table width="100%">
-<tr>
-<td width="55%" valign="top">
+<a href="https://github.com/Akhils696/Price-Pilot-AI"><img src="./assets/pricing.svg" width="49%" alt="PricePilot AI — revenue and order dashboard"></a>
+<a href="https://github.com/Akhils696/TrustLens-Sprint-Four-Hack"><img src="./assets/trust.svg" width="49%" alt="TrustLens — an explanation for a flagged name"></a>
 
-## 🎓 About Me
+**[PricePilot AI](https://github.com/Akhils696/Price-Pilot-AI)** · Pricing and demand forecasting<br>
+I led the integration of pricing models with a Flask API and dashboard for Infosys Springboard Team 1. Retailers can compare eight pricing strategies and test what happens to margins when costs change. The [forecasting pipeline](https://github.com/Akhils696/Price-Pilot-AI/blob/main/src/train_demand_forecast.py) holds out the most recent 20% of days for evaluation.
 
-Pursuing Computer Science Engineering at Amrita Vishwa Vidyapeetham with a passion for creating intelligent systems. My work focuses on the intersection of **artificial intelligence**, **software development**, and **embedded systems**. I specialize in building practical solutions that bridge theoretical concepts with real-world applications.
+**[TrustLens](https://github.com/Akhils696/TrustLens-Sprint-Four-Hack)** · Document privacy<br>
+What if a redaction tool misses a name? I built a review flow where readers can question unmarked text, inspect the explanation and correct a decision before exporting a PDF. The [review workspace](https://github.com/Akhils696/TrustLens-Sprint-Four-Hack/blob/main/src/app/review/page.tsx) connects Next.js to FastAPI and Gemini.
 
-</td>
-<td width="45%" valign="top">
+**[Smart Offer](https://github.com/Akhils696/Smart-offer-slot-booking-system)** · Reservation systems<br>
+When two people try to book the last slot, a version check catches the stale write. The [.NET booking service](https://github.com/Akhils696/Smart-offer-slot-booking-system/blob/main/Backend/Services/BookingService.cs) rolls back that transaction and returns a conflict so the customer can try again.
 
-## 🔧 Currently Working On
-
-**Smart IoT Systems**
-Developing Arduino-based solutions with sensor integration for real-time monitoring and automation.
-
-**Machine Learning Applications**
-Creating AI models for pattern recognition and predictive analysis in computational problems.
-
-</td>
-</tr>
-</table>
-
-<!-- Custom Divider -->
-<div style="height: 3px; background: linear-gradient(90deg, #2563eb, #7c3aed, #0891b2); border-radius: 2px; margin: 20px 0;"></div>
-
-## 📁 Projects Showcase
-
-<table width="100%">
-<tr>
-<th>Project</th>
-<th>Description</th>
-<th>Status</th>
-<th>Technologies</th>
-</tr>
-<tr>
-<td><b>📍 GPS Tracking System</b></td>
-<td>Real-time location monitoring using Arduino with integrated sensor networks for precise tracking.</td>
-<td><img src="https://img.shields.io/badge/Completed-10b981?style=flat-square&logo=checkmarx&logoColor=white"/></td>
-<td>Arduino · C · GPS · Sensors</td>
-</tr>
-<tr>
-<td><b>🧠 AI Algorithm Development</b></td>
-<td>Machine learning models for computational problem solving and pattern recognition.</td>
-<td><img src="https://img.shields.io/badge/In%20Progress-f59e0b?style=flat-square&logo=progress&logoColor=white"/></td>
-<td>Python · Scikit-learn · Algorithms</td>
-</tr>
-<tr>
-<td><b>📊 MATLAB Simulation Suite</b></td>
-<td>Comprehensive mathematical modeling and simulation environment for algorithm validation.</td>
-<td><img src="https://img.shields.io/badge/Completed-8b5cf6?style=flat-square&logo=matlab&logoColor=white"/></td>
-<td>MATLAB · Simulation · Analysis</td>
-</tr>
-</table>
-
-<!-- Custom Divider -->
-<div style="height: 3px; background: linear-gradient(90deg, #2563eb, #7c3aed, #0891b2); border-radius: 2px; margin: 20px 0;"></div>
-
-## 💻 Technical Skills
-
-<div align="center">
-
-<!-- Programming Languages -->
-<h3>Programming Languages</h3>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-<img src="https://img.shields.io/badge/Embedded%20C-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-
-<!-- Web Technologies -->
-<h3>Web Development</h3>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-
-<!-- Tools & Platforms -->
-<h3>Tools & Platforms</h3>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
-
-</div>
-
-<!-- Custom Divider -->
-<div style="height: 3px; background: linear-gradient(90deg, #2563eb, #7c3aed, #0891b2); border-radius: 2px; margin: 20px 0;"></div>
-
-## 📚 Learning Journey
+- **[RAPID-100](https://github.com/Akhils696/rapid100-ai-dispatch)** — Emergency dispatch prototype with Whisper transcription, incident classification and a React dashboard. Includes a simulation mode.
+- **[Aurentra](https://github.com/Akhils696/Aurentra)** — A Next.js studio site with scroll-linked device mockups, service pages and a guided inquiry form.
+- **[Student Planner](https://github.com/Akhils696/Student-Manager)** — A React and Redux workspace for student records, task assignments and deadlines, backed by Express and MongoDB.
 
 <details>
-<summary><b>📚 Current Studies & Interests</b></summary>
-<br/>
+<summary><strong>More prototypes, embedded systems and earlier work</strong></summary>
 
-| Area | Focus | Progress |
-|------|-------|----------|
-| **Machine Learning** | Neural networks and deep learning | 🟢 Active |
-| **Embedded Systems** | IoT and microcontroller programming | 🟢 Active |
-| **Data Structures** | Algorithms and optimization | 🟡 In Progress |
-| **Web Development** | Full-stack application building | 🟢 Completed |
-
-**Current Learning Goals:**
-- Advanced AI algorithms and neural network architectures
-- Real-time embedded system design
-- Cloud computing and distributed systems
-- Software architecture and design patterns
+- **[Evo Academy, API documentation &amp; testing, and CyberAgent](https://akhil-696-portfolio.vercel.app/#projects)** — Open the full project list for document-grounded quizzes, in-browser API testing and controlled security simulations.
+- **[Engineering notebook](https://akhil-696-portfolio.vercel.app/#experiments)** — Arduino visit recorder design and simulation, an ESP32 motion indicator, MotionInTheWild, Milvus document search, TeamForge and campus app prototypes.
+- **[HACTIVATORS](https://github.com/Akhils696/HACTIVATORS)** — Drone camera and GPS simulation for SIH 2024.
+- **[Timetable management](https://github.com/Akhils696/Time-Table-Management-System)** and **[Tic-tac-toe](https://github.com/Akhils696/tic-tac-toe-python)** — Earlier Python work.
+- **[Portfolio source](https://github.com/Akhils696/Portfolio)** — Next.js static export with SVG illustrations and interactive data demos.
 
 </details>
 
-<!-- Custom Divider -->
-<div style="height: 3px; background: linear-gradient(90deg, #2563eb, #7c3aed, #0891b2); border-radius: 2px; margin: 20px 0;"></div>
+## Research and experiments
 
-## 📊 GitHub Analytics
+### [Measuring spray droplets](https://github.com/Akhils696/sam3-cnn-shap-droplet-pipeline)
 
-<div align="center">
+A reflection can look like a droplet. Two touching droplets can look like one. I worked on high-speed image acquisition and a pipeline that combines OpenCV candidate detection, SAM3 segmentation, CNN filtering and SHAP analysis.
 
-<!-- GitHub Stats -->
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Akhils696&show_icons=true&theme=blue-green&hide_border=true&bg_color=0a192f&title_color=64ffda&icon_color=64ffda&text_color=8892b0&ring_color=64ffda&count_private=true&include_all_commits=true"/>
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akhils696&layout=compact&theme=blue-green&hide_border=true&bg_color=0a192f&title_color=64ffda&text_color=8892b0&langs_count=6"/>
+The [shared run](https://github.com/Akhils696/sam3-cnn-shap-droplet-pipeline/blob/main/March1finalrun/final_resultoutput/results/run_summary.json) retained **41,218 detections across 1,200 images**. The chart shows the Sauter mean diameter for each of 24 experimental classes. The class means range from 14.03 to 16.75 pixels. Validating physical sizes still requires paired instrument readings.
 
-</div>
+<a href="https://akhil-696-portfolio.vercel.app/#droplet-demo"><picture><source media="(max-width: 600px)" srcset="./assets/droplets-mobile.svg"><img src="./assets/droplets.svg" width="100%" alt="Sauter mean diameter across 24 classes, ranging from 14.03 pixels in class 2 to 16.75 in class 24. Open the interactive chart."></picture></a>
 
-<div align="center">
-<!-- GitHub Streak -->
-<img src="https://streak-stats.demolab.com?user=Akhils696&theme=blue-green&hide_border=true&background=0a192f&ring=64ffda&fire=64ffda&currStreakLabel=64ffda&sideLabels=64ffda&dates=8892b0"/>
-</div>
+[Explore all 24 classes](https://akhil-696-portfolio.vercel.app/#droplet-demo) · [Source data](https://github.com/Akhils696/sam3-cnn-shap-droplet-pipeline/blob/8abf86a688b0f2cdfa2c4772514c66f06fd0876e/March1finalrun/final_resultoutput/results/class_level.csv)
 
-<div align="center">
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akhils696&bg_color=0a192f&color=64ffda&line=64ffda&point=64ffda&area=true&area_color=112240&hide_border=true" width="100%"/>
-</div>
+### [Swin-UMamba](https://github.com/Akhils696/Swin-UMamba-Medical-Image-Segmentation) · Medical image segmentation
 
-<!-- Custom Divider -->
-<div style="height: 3px; background: linear-gradient(90deg, #2563eb, #7c3aed, #0891b2); border-radius: 2px; margin: 20px 0;"></div>
+I adapted [OpenMedLab’s architecture](https://github.com/openmedlab/Swin-UMamba) for a Windows CUDA workflow with nnU-Net v2. I tested synthetic liver, kidney and spleen masks using Dice and surface Dice. These tests check the pipeline and do not establish clinical accuracy. Sai Yogeshwer contributed the mathematical and [performance analysis](https://github.com/Akhils696/Swin-UMamba-Medical-Image-Segmentation/blob/main/docs/COMPUTATIONAL_PERFORMANCE_REPORT.md).
 
-## 🎯 Career Aspirations
+### [Airfoil self-noise](https://github.com/Akhils696/Airfoil-Self-Noise-prediction) · Explainable regression
 
-```
-🎯 Short-term Goals
-├── Master AI algorithms and neural networks
-├── Complete advanced embedded systems projects
-└── Build a portfolio of practical applications
+I compared six models for predicting sound pressure. A neural network trained on the errors of a linear model achieved the lowest [reported test RMSE](https://github.com/Akhils696/Airfoil-Self-Noise-prediction/blob/main/metrics_summary.md), **1.5826** across 265 test samples. [Compare the models interactively](https://akhil-696-portfolio.vercel.app/#airfoil-demo).
 
-🚀 Mid-term Vision
-├── Strong foundation in software architecture
-├── Contribute to meaningful open-source projects
-└── Gain industry experience through internships
+### [Drinking water scarcity in Kolundurai Village](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5678442) · Field research
 
-🌟 Long-term Ambition
-├── Career in AI-driven software engineering
-├── Work on cutting-edge technology solutions
-└── Make impactful contributions to the field
-```
+Our team used community conversations and participatory rural appraisal to examine how households obtain drinking water and what they spend on outside suppliers. I co-authored the [SSRN working paper](https://doi.org/10.2139/ssrn.5678442) and presented the work at ICSRF 2025.
 
-**Core Philosophy:** *Depth over breadth. Systems over trends. Build solutions that create real value.*
+## Experience and achievements
 
-<!-- Custom Divider -->
-<div style="height: 3px; background: linear-gradient(90deg, #2563eb, #7c3aed, #0891b2); border-radius: 2px; margin: 20px 0;"></div>
+- **[ACM COMPUTE 2026](https://www.amrita.edu/events/acm-compute-2026-ninth-annual-conference-on-computing-education/)** · Helped coordinate guest arrivals, transport and sponsor materials for the computing education conference at Amrita.
+- **[Infosys Springboard](https://github.com/Akhils696/Price-Pilot-AI#22-contributors)** · Solution architect, lead engineer and ML developer on the PricePilot AI team project.
+- **[ShadowFox](https://github.com/Akhils696/ShadowFox)** · Python development intern, May 2025. Built a Hangman game and a web scraper.
+- **[B.Tech in Computer Science and Engineering](https://akhil-696-portfolio.vercel.app/#achievements)** · Amrita, 2024–2028 (expected). CGPA 8.3/10.
+- **Four open hackathons** · Team prototypes include Smart Offer for the Willovate Hackathon. [SIH 2024 presentation](https://github.com/Akhils696/HACTIVATORS/blob/main/SIH2024_HACTIVATORS.pptx) · [Algorithm practice](https://github.com/Akhils696/Leet-Code)
 
-## 🤝 Let's Connect
+## Technical skills
 
-<div align="center">
+- **Languages** · Python, TypeScript, JavaScript, C#, Java, C, Embedded C and shell scripting
+- **Machine learning** · PyTorch, OpenCV, SAM3, nnU-Net, XGBoost, SHAP, Grad-CAM and CUDA
+- **Language and retrieval** · Whisper, Gemini, LangChain, embeddings, Milvus and Weaviate
+- **Web and APIs** · React, Next.js, Node.js, Express, FastAPI, Flask, .NET and WebSockets
+- **Data and delivery** · PostgreSQL, SQLite, MongoDB, Firebase, Docker, GitHub Actions, pytest and Vercel
+- **Hardware** · Arduino, ESP32, I²C, RFID, GPS and KiCad
 
-<!-- Social Media Badges -->
-<a href="https://www.linkedin.com/in/akhil-senthil-430b6a317">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/Akhils696">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.hackerrank.com/akhilsenthil696">
-  <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-<a href="https://leetcode.com/AKHIL_S_696">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-<a href="https://instagram.com/_akxil_s_">
-  <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
+[Skills with project examples](https://akhil-696-portfolio.vercel.app/#engineering) · [LeetCode](https://leetcode.com/u/AKHIL_S_696/) · [HackerRank](https://www.hackerrank.com/profile/akhilsenthil696)
 
-<br/><br/>
+---
 
-### 📧 Contact Information
-
-| Platform | Handle |
-|----------|--------|
-| **📧 Email** | akhilsenthil696@gmail.com |
-| **💼 LinkedIn** | linkedin.com/in/akhil-senthil-430b6a317 |
-| **💻 GitHub** | github.com/Akhils696 |
-| **🏆 HackerRank** | hackerrank.com/akhilsenthil696 |
-| **📊 LeetCode** | leetcode.com/AKHIL_S_696 |
-| **📸 Instagram** | @_akxil_s_ |
-
-</div>
-
-<div align="center" style="margin-top: 30px; padding: 20px; background: linear-gradient(135deg, #0a192f, #112240); border-radius: 15px;">
-
-### 💡 Open to Collaborations
-I'm always excited to work on interesting projects, discuss AI and software development concepts, and collaborate on innovative solutions. Feel free to reach out!
-
-</div>
+**Working on a similar problem?** [Email me](mailto:akhilsenthil696@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/akhil-senthil-430b6a317).

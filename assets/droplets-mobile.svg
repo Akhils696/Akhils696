@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 248" width="422" height="248" role="img" aria-labelledby="title description">
+  <title id="title">Sauter mean diameter in pixels by experiment class</title>
+  <desc id="description">24 classes. Class 2 has the smallest mean at 14.03 pixels and class 24 the largest at 16.75.</desc>
+  <style>
+    text{font-family:Arial,sans-serif;font-size:17px;fill:#c4d8f6}
+    @media (prefers-reduced-motion:no-preference){
+      .curve{animation:draw 2.8s ease-out}
+      .dot{animation:appear .4s ease-out backwards}
+    }
+    @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    @keyframes appear{from{opacity:.25}to{opacity:1}}
+  </style>
+  <rect width="422" height="248" rx="16" fill="#10284b"/>
+  <text x="21" y="38" style="font-size:22px;font-weight:bold;fill:#ffebcc">Sauter mean diameter (px)</text>
+  <text x="12" y="202">14</text><path d="M45 196h345" stroke="#496180" stroke-dasharray="3 5"/>
+  <text x="12" y="161">15</text><path d="M45 155h345" stroke="#496180" stroke-dasharray="3 5"/>
+  <text x="12" y="120">16</text><path d="M45 114h345" stroke="#496180" stroke-dasharray="3 5"/>
+  <text x="12" y="79">17</text><path d="M45 73h345" stroke="#496180" stroke-dasharray="3 5"/>
+  <path d="M45 164 L60 195 L75 183 L90 173 L105 139 L120 164 L135 145 L150 137 L165 116 L180 136 L195 123 L210 109 L225 109 L240 127 L255 117 L270 96 L285 89 L300 108 L315 96 L330 98 L345 83 L360 90 L375 98 L390 83V196H45Z" fill="#254e83"/>
+  <path class="curve" d="M45 164 L60 195 L75 183 L90 173 L105 139 L120 164 L135 145 L150 137 L165 116 L180 136 L195 123 L210 109 L225 109 L240 127 L255 117 L270 96 L285 89 L300 108 L315 96 L330 98 L345 83 L360 90 L375 98 L390 83" fill="none" stroke="#a7caff" stroke-width="3" pathLength="1" stroke-dasharray="1" stroke-linejoin="round"/>
+  <circle class="dot" cx="45" cy="164" r="3.5" fill="#ffebcc" style="animation-delay:0ms"/>
+  <circle class="dot" cx="60" cy="195" r="5" fill="#ff8c51" style="animation-delay:75ms"/>
+  <circle class="dot" cx="75" cy="183" r="3.5" fill="#ffebcc" style="animation-delay:150ms"/>
+  <circle class="dot" cx="90" cy="173" r="3.5" fill="#ffebcc" style="animation-delay:225ms"/>
+  <circle class="dot" cx="105" cy="139" r="3.5" fill="#ffebcc" style="animation-delay:300ms"/>
+  <circle class="dot" cx="120" cy="164" r="3.5" fill="#ffebcc" style="animation-delay:375ms"/>
+  <circle class="dot" cx="135" cy="145" r="3.5" fill="#ffebcc" style="animation-delay:450ms"/>
+  <circle class="dot" cx="150" cy="137" r="3.5" fill="#ffebcc" style="animation-delay:525ms"/>
+  <circle class="dot" cx="165" cy="116" r="3.5" fill="#ffebcc" style="animation-delay:600ms"/>
+  <circle class="dot" cx="180" cy="136" r="3.5" fill="#ffebcc" style="animation-delay:675ms"/>
+  <circle class="dot" cx="195" cy="123" r="3.5" fill="#ffebcc" style="animation-delay:750ms"/>
+  <circle class="dot" cx="210" cy="109" r="3.5" fill="#ffebcc" style="animation-delay:825ms"/>
+  <circle class="dot" cx="225" cy="109" r="3.5" fill="#ffebcc" style="animation-delay:900ms"/>
+  <circle class="dot" cx="240" cy="127" r="3.5" fill="#ffebcc" style="animation-delay:975ms"/>
+  <circle class="dot" cx="255" cy="117" r="3.5" fill="#ffebcc" style="animation-delay:1050ms"/>
+  <circle class="dot" cx="270" cy="96" r="3.5" fill="#ffebcc" style="animation-delay:1125ms"/>
+  <circle class="dot" cx="285" cy="89" r="3.5" fill="#ffebcc" style="animation-delay:1200ms"/>
+  <circle class="dot" cx="300" cy="108" r="3.5" fill="#ffebcc" style="animation-delay:1275ms"/>
+  <circle class="dot" cx="315" cy="96" r="3.5" fill="#ffebcc" style="animation-delay:1350ms"/>
+  <circle class="dot" cx="330" cy="98" r="3.5" fill="#ffebcc" style="animation-delay:1425ms"/>
+  <circle class="dot" cx="345" cy="83" r="3.5" fill="#ffebcc" style="animation-delay:1500ms"/>
+  <circle class="dot" cx="360" cy="90" r="3.5" fill="#ffebcc" style="animation-delay:1575ms"/>
+  <circle class="dot" cx="375" cy="98" r="3.5" fill="#ffebcc" style="animation-delay:1650ms"/>
+  <circle class="dot" cx="390" cy="83" r="5" fill="#ff8c51" style="animation-delay:1725ms"/>
+  <text x="45" y="227" text-anchor="middle">1</text>
+  <text x="120" y="227" text-anchor="middle">6</text>
+  <text x="210" y="227" text-anchor="middle">12</text>
+  <text x="300" y="227" text-anchor="middle">18</text>
+  <text x="390" y="227" text-anchor="middle">24</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 259" width="790" height="259" role="img" aria-labelledby="title description">
+  <title id="title">Sauter mean diameter in pixels by experiment class</title>
+  <desc id="description">24 classes. Class 2 has the smallest mean at 14.03 pixels and class 24 the largest at 16.75.</desc>
+  <style>
+    text{font-family:Arial,sans-serif;font-size:17px;fill:#c4d8f6}
+    @media (prefers-reduced-motion:no-preference){
+      .curve{animation:draw 2.8s ease-out}
+      .dot{animation:appear .4s ease-out backwards}
+    }
+    @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    @keyframes appear{from{opacity:.25}to{opacity:1}}
+  </style>
+  <rect width="790" height="259" rx="16" fill="#10284b"/>
+  <text x="24" y="38" style="font-size:22px;font-weight:bold;fill:#ffebcc">Sauter mean diameter (px)</text>
+  <text x="752" y="38" text-anchor="end" style="fill:#ffb48c">Experiment class</text>
+  <text x="15" y="210">14</text><path d="M54 204h690" stroke="#496180" stroke-dasharray="3 5"/>
+  <text x="15" y="166">15</text><path d="M54 160h690" stroke="#496180" stroke-dasharray="3 5"/>
+  <text x="15" y="122">16</text><path d="M54 116h690" stroke="#496180" stroke-dasharray="3 5"/>
+  <text x="15" y="78">17</text><path d="M54 72h690" stroke="#496180" stroke-dasharray="3 5"/>
+  <path d="M54 169 L84 203 L114 191 L144 179 L174 143 L204 169 L234 149 L264 140 L294 118 L324 139 L354 126 L384 111 L414 111 L444 130 L474 119 L504 96 L534 89 L564 109 L594 96 L624 99 L654 83 L684 90 L714 99 L744 83V205H54Z" fill="#254e83"/>
+  <path class="curve" d="M54 169 L84 203 L114 191 L144 179 L174 143 L204 169 L234 149 L264 140 L294 118 L324 139 L354 126 L384 111 L414 111 L444 130 L474 119 L504 96 L534 89 L564 109 L594 96 L624 99 L654 83 L684 90 L714 99 L744 83" fill="none" stroke="#a7caff" stroke-width="3" pathLength="1" stroke-dasharray="1" stroke-linejoin="round"/>
+  <circle class="dot" cx="54" cy="169" r="4" fill="#ffebcc" style="animation-delay:0ms"/>
+  <circle class="dot" cx="84" cy="203" r="6" fill="#ff8c51" style="animation-delay:75ms"/>
+  <circle class="dot" cx="114" cy="191" r="4" fill="#ffebcc" style="animation-delay:150ms"/>
+  <circle class="dot" cx="144" cy="179" r="4" fill="#ffebcc" style="animation-delay:225ms"/>
+  <circle class="dot" cx="174" cy="143" r="4" fill="#ffebcc" style="animation-delay:300ms"/>
+  <circle class="dot" cx="204" cy="169" r="4" fill="#ffebcc" style="animation-delay:375ms"/>
+  <circle class="dot" cx="234" cy="149" r="4" fill="#ffebcc" style="animation-delay:450ms"/>
+  <circle class="dot" cx="264" cy="140" r="4" fill="#ffebcc" style="animation-delay:525ms"/>
+  <circle class="dot" cx="294" cy="118" r="4" fill="#ffebcc" style="animation-delay:600ms"/>
+  <circle class="dot" cx="324" cy="139" r="4" fill="#ffebcc" style="animation-delay:675ms"/>
+  <circle class="dot" cx="354" cy="126" r="4" fill="#ffebcc" style="animation-delay:750ms"/>
+  <circle class="dot" cx="384" cy="111" r="4" fill="#ffebcc" style="animation-delay:825ms"/>
+  <circle class="dot" cx="414" cy="111" r="4" fill="#ffebcc" style="animation-delay:900ms"/>
+  <circle class="dot" cx="444" cy="130" r="4" fill="#ffebcc" style="animation-delay:975ms"/>
+  <circle class="dot" cx="474" cy="119" r="4" fill="#ffebcc" style="animation-delay:1050ms"/>
+  <circle class="dot" cx="504" cy="96" r="4" fill="#ffebcc" style="animation-delay:1125ms"/>
+  <circle class="dot" cx="534" cy="89" r="4" fill="#ffebcc" style="animation-delay:1200ms"/>
+  <circle class="dot" cx="564" cy="109" r="4" fill="#ffebcc" style="animation-delay:1275ms"/>
+  <circle class="dot" cx="594" cy="96" r="4" fill="#ffebcc" style="animation-delay:1350ms"/>
+  <circle class="dot" cx="624" cy="99" r="4" fill="#ffebcc" style="animation-delay:1425ms"/>
+  <circle class="dot" cx="654" cy="83" r="4" fill="#ffebcc" style="animation-delay:1500ms"/>
+  <circle class="dot" cx="684" cy="90" r="4" fill="#ffebcc" style="animation-delay:1575ms"/>
+  <circle class="dot" cx="714" cy="99" r="4" fill="#ffebcc" style="animation-delay:1650ms"/>
+  <circle class="dot" cx="744" cy="83" r="6" fill="#ff8c51" style="animation-delay:1725ms"/>
+  <text x="54" y="237" text-anchor="middle">1</text>
+  <text x="144" y="237" text-anchor="middle">4</text>
+  <text x="264" y="237" text-anchor="middle">8</text>
+  <text x="384" y="237" text-anchor="middle">12</text>
+  <text x="504" y="237" text-anchor="middle">16</text>
+  <text x="624" y="237" text-anchor="middle">20</text>
+  <text x="744" y="237" text-anchor="middle">24</text>
+</svg>
