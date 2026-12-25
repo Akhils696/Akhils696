@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 248" width="720" height="248">
+<title>Public GitHub activity · December 2026</title>
+<style>
+ text{font:22px Arial,sans-serif;fill:#d8e8ff;text-anchor:middle}
+ .number{font:bold 56px Arial,sans-serif;fill:#fff5de}
+ @media(prefers-reduced-motion:no-preference){
+ .branch{animation:merge 2.7s ease-in-out both}
+ .node{animation:pop .55s ease-out backwards;transform-box:fill-box;transform-origin:center}
+ }
+ @keyframes merge{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+ @keyframes pop{from{transform:scale(.25)}}
+</style>
+<rect width="720" height="248" rx="22" fill="#10294e"/>
+<path d="M0 100L105 58 160 76 255 30 335 73 395 50 468 104 597 23 720 85V112H0Z" fill="#1b406f"/>
+<path stroke="#9cc7fd" stroke-width="4" d="M0 84H720"/>
+<path class="branch" pathLength="1" stroke-dasharray="1" stroke="#ff8048" stroke-width="5" fill="none" d="M120 84C205 84 187 31 250 31H462C530 31 513 84 600 84"/>
+<circle class="node" style="animation-delay:0s" cx="120" cy="84" r="10" fill="#ff743d" stroke="#fff1d5" stroke-width="4"/>
+<text class="number" x="120" y="176">21</text>
+<text x="120" y="216">Public repos</text>
+<circle class="node" style="animation-delay:1.1s" cx="360" cy="31" r="10" fill="#ff743d" stroke="#fff1d5" stroke-width="4"/>
+<text class="number" x="360" y="176">639</text>
+<text x="360" y="216">Indexed commits</text>
+<circle class="node" style="animation-delay:2.2s" cx="600" cy="84" r="10" fill="#ff743d" stroke="#fff1d5" stroke-width="4"/>
+<text class="number" x="600" y="176">30</text>
+<text x="600" y="216">Merged PRs</text>
+</svg>

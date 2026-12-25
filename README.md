@@ -16,6 +16,21 @@ I’m **Akhil**, a computer science undergraduate at Amrita Vishwa Vidyapeetham 
 
 I’m open to **AI/ML and software engineering internships** and research collaborations. [Get in touch](mailto:akhilsenthil696@gmail.com).
 
+## On GitHub
+
+<a href="https://github.com/Akhils696?tab=repositories"><img src="./assets/activity.svg" width="100%" alt="21 public repositories, 639 indexed commits in my public repositories and 30 merged pull requests across four other repositories."></a>
+
+I joined GitHub in June 2024. My [21 public repositories](https://github.com/Akhils696?tab=repositories) include 20 non-fork repositories and one fork. Python leads nine of them, followed by TypeScript in four. I use both in [TrustLens](https://github.com/Akhils696/TrustLens-Sprint-Four-Hack), where the review interface and the document service share one workflow.
+
+Through **24 December 2026**, GitHub indexed [639 commits I authored in my public repositories](https://github.com/search?q=author%3AAkhils696+user%3AAkhils696+author-date%3A%3C2026-12-25&type=commits). I also authored [30 merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AAkhils696+merged%3A%3C2026-12-25&type=pullrequests) across four other repositories.
+
+- **KGMS school website** · 19 merged PRs · [Gallery lazy loading](https://github.com/Subash-G-S/KGMS_school/pull/15) · [Mobile image loading](https://github.com/Subash-G-S/KGMS_school/pull/20)
+- **API documentation generator** · 6 merged PRs · [Performance and predictions](https://github.com/Chittesh249/Api-Documentation-generator/pull/1) · [Document generation](https://github.com/Chittesh249/Api-Documentation-generator/pull/7)
+- **Queens Game** · 4 merged PRs · [Board interactions](https://github.com/Chittesh249/Queens-Game/pull/2) · [Game modes](https://github.com/Chittesh249/Queens-Game/pull/3)
+- **Semantic RAG engine** · 1 merged PR · [API fixes and stability](https://github.com/Chittesh249/semantic-rag-engine/pull/1)
+
+**Code to explore** · My [algorithm practice repository](https://github.com/Akhils696/Leet-Code) has 32 Python files and eight SQL files, from [binary trees](https://github.com/Akhils696/Leet-Code/blob/main/101_symmetric_tree.py) to [ranking salaries](https://github.com/Akhils696/Leet-Code/blob/main/176_second_highest_salary.sql). For application testing, see [PricePilot’s inference tests](https://github.com/Akhils696/Price-Pilot-AI/blob/main/tests/test_ml_inference.py).
+
 ## Selected projects
 
 <a href="https://github.com/Akhils696/Price-Pilot-AI"><img src="./assets/pricing.svg" width="49%" alt="PricePilot AI — revenue dashboard and price engine"></a>
@@ -37,7 +52,7 @@ When two people try to book the last slot, a version check catches the stale wri
 <details>
 <summary><strong>More prototypes, embedded systems and earlier work</strong></summary>
 
-- **[Evo Academy, API documentation &amp; testing, and CyberAgent](https://akhil-696-portfolio.vercel.app/#projects)** — Open the full project list for document-grounded quizzes, in-browser API testing and controlled security simulations.
+- **[Evo Academy and CyberAgent](https://akhil-696-portfolio.vercel.app/#projects)** — Open the full project list for document-grounded quizzes and controlled security simulations.
 - **[Engineering notebook](https://akhil-696-portfolio.vercel.app/#experiments)** — Arduino visit recorder design and simulation, an ESP32 motion indicator, MotionInTheWild, Milvus document search, TeamForge and campus app prototypes.
 - **[HACTIVATORS](https://github.com/Akhils696/HACTIVATORS)** — Drone camera and GPS simulation for SIH 2024.
 - **[Timetable management](https://github.com/Akhils696/Time-Table-Management-System)** and **[Tic-tac-toe](https://github.com/Akhils696/tic-tac-toe-python)** — Earlier Python work.
