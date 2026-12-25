@@ -1,0 +1,407 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="657" viewBox="0 0 520 657">
+<title>GitHub contributions · 2025-12-21 to 2026-12-25</title>
+<style>
+text{font:21px Arial,sans-serif;fill:#d4e6ff}
+.month{font-size:19px}
+.big{font:bold 46px Arial,sans-serif;fill:#fff3d7}
+.grid rect{width:14.7px;height:14.7px;rx:3px}
+@media(prefers-reduced-motion:no-preference){
+ .branch{animation:merge 2.5s ease both}
+ .lit{animation:light .65s ease-out backwards;transform-box:fill-box;transform-origin:center}
+}
+@keyframes merge{from{stroke-dashoffset:1}}
+@keyframes light{from{transform:scale(.65);fill:#294569}70%{transform:scale(1.08)}}
+</style>
+<rect width="100%" height="100%" rx="21" fill="#10294e"/>
+<svg width="100%" height="70" viewBox="0 0 720 70" preserveAspectRatio="none">
+ <path d="M0 56L105 15 160 35 255 5 335 53 395 30 468 59 597 8 720 46V70H0Z" fill="#1b406f"/>
+ <path stroke="#9cc7fd" stroke-width="3" d="M0 54H720"/>
+ <path class="branch" pathLength="1" stroke-dasharray="1" stroke="#ff8048" stroke-width="4" fill="none" d="M120 54C205 54 187 20 250 20H462C530 20 513 54 600 54"/>
+</svg>
+<g text-anchor="middle" transform="translate(86.66666666666667 0)">
+<circle cy="54" r="7" fill="#ff743d" stroke="#fff1d5" stroke-width="3"/>
+<text class="big" y="119">21</text><text y="147">Public repos</text></g>
+<g text-anchor="middle" transform="translate(260 0)">
+<circle cy="20" r="7" fill="#ff743d" stroke="#fff1d5" stroke-width="3"/>
+<text class="big" y="119">646</text><text y="147">Own commits</text></g>
+<g text-anchor="middle" transform="translate(433.3333333333333 0)">
+<circle cy="54" r="7" fill="#ff743d" stroke="#fff1d5" stroke-width="3"/>
+<text class="big" y="119">30</text><text y="147">Merged PRs</text></g>
+<text x="26" y="197" style="font-weight:bold;fill:#fff3d7">962 contributions</text>
+<text x="26" y="226" text-anchor="start">21 Dec 2025 – 25 Dec 2026</text>
+<g class="grid">
+<rect class="lit" style="animation-delay:0.00s" x="26.0" y="288.0" fill="#7eafe4"><title>21 Dec 2025 · 3</title></rect>
+<rect class="lit" style="animation-delay:0.00s" x="26.0" y="305.3" fill="#7eafe4"><title>22 Dec 2025 · 4</title></rect>
+<rect x="26.0" y="322.7" fill="#294569"><title>23 Dec 2025 · 0</title></rect>
+<rect x="26.0" y="340.0" fill="#294569"><title>24 Dec 2025 · 0</title></rect>
+<rect x="26.0" y="357.3" fill="#294569"><title>25 Dec 2025 · 0</title></rect>
+<rect x="26.0" y="374.7" fill="#294569"><title>26 Dec 2025 · 0</title></rect>
+<rect x="26.0" y="392.0" fill="#294569"><title>27 Dec 2025 · 0</title></rect>
+<rect x="43.3" y="288.0" fill="#294569"><title>28 Dec 2025 · 0</title></rect>
+<rect x="43.3" y="305.3" fill="#294569"><title>29 Dec 2025 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.04s" x="43.3" y="322.7" fill="#426fab"><title>30 Dec 2025 · 2</title></rect>
+<rect x="43.3" y="340.0" fill="#294569"><title>31 Dec 2025 · 0</title></rect>
+<rect x="43.3" y="357.3" fill="#294569"><title>1 Jan 2026 · 0</title></rect>
+<rect x="43.3" y="374.7" fill="#294569"><title>2 Jan 2026 · 0</title></rect>
+<rect x="43.3" y="392.0" fill="#294569"><title>3 Jan 2026 · 0</title></rect>
+<text class="month" x="60.7" y="278.0">Jan</text><rect x="60.7" y="288.0" fill="#294569"><title>4 Jan 2026 · 0</title></rect>
+<rect x="60.7" y="305.3" fill="#294569"><title>5 Jan 2026 · 0</title></rect>
+<rect x="60.7" y="322.7" fill="#294569"><title>6 Jan 2026 · 0</title></rect>
+<rect x="60.7" y="340.0" fill="#294569"><title>7 Jan 2026 · 0</title></rect>
+<rect x="60.7" y="357.3" fill="#294569"><title>8 Jan 2026 · 0</title></rect>
+<rect x="60.7" y="374.7" fill="#294569"><title>9 Jan 2026 · 0</title></rect>
+<rect x="60.7" y="392.0" fill="#294569"><title>10 Jan 2026 · 0</title></rect>
+<rect x="78.0" y="288.0" fill="#294569"><title>11 Jan 2026 · 0</title></rect>
+<rect x="78.0" y="305.3" fill="#294569"><title>12 Jan 2026 · 0</title></rect>
+<rect x="78.0" y="322.7" fill="#294569"><title>13 Jan 2026 · 0</title></rect>
+<rect x="78.0" y="340.0" fill="#294569"><title>14 Jan 2026 · 0</title></rect>
+<rect x="78.0" y="357.3" fill="#294569"><title>15 Jan 2026 · 0</title></rect>
+<rect x="78.0" y="374.7" fill="#294569"><title>16 Jan 2026 · 0</title></rect>
+<rect x="78.0" y="392.0" fill="#294569"><title>17 Jan 2026 · 0</title></rect>
+<rect x="95.3" y="288.0" fill="#294569"><title>18 Jan 2026 · 0</title></rect>
+<rect x="95.3" y="305.3" fill="#294569"><title>19 Jan 2026 · 0</title></rect>
+<rect x="95.3" y="322.7" fill="#294569"><title>20 Jan 2026 · 0</title></rect>
+<rect x="95.3" y="340.0" fill="#294569"><title>21 Jan 2026 · 0</title></rect>
+<rect x="95.3" y="357.3" fill="#294569"><title>22 Jan 2026 · 0</title></rect>
+<rect x="95.3" y="374.7" fill="#294569"><title>23 Jan 2026 · 0</title></rect>
+<rect x="95.3" y="392.0" fill="#294569"><title>24 Jan 2026 · 0</title></rect>
+<rect x="112.7" y="288.0" fill="#294569"><title>25 Jan 2026 · 0</title></rect>
+<rect x="112.7" y="305.3" fill="#294569"><title>26 Jan 2026 · 0</title></rect>
+<rect x="112.7" y="322.7" fill="#294569"><title>27 Jan 2026 · 0</title></rect>
+<rect x="112.7" y="340.0" fill="#294569"><title>28 Jan 2026 · 0</title></rect>
+<rect x="112.7" y="357.3" fill="#294569"><title>29 Jan 2026 · 0</title></rect>
+<rect x="112.7" y="374.7" fill="#294569"><title>30 Jan 2026 · 0</title></rect>
+<rect x="112.7" y="392.0" fill="#294569"><title>31 Jan 2026 · 0</title></rect>
+<text class="month" x="130.0" y="278.0">Feb</text><rect x="130.0" y="288.0" fill="#294569"><title>1 Feb 2026 · 0</title></rect>
+<rect x="130.0" y="305.3" fill="#294569"><title>2 Feb 2026 · 0</title></rect>
+<rect x="130.0" y="322.7" fill="#294569"><title>3 Feb 2026 · 0</title></rect>
+<rect x="130.0" y="340.0" fill="#294569"><title>4 Feb 2026 · 0</title></rect>
+<rect x="130.0" y="357.3" fill="#294569"><title>5 Feb 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.25s" x="130.0" y="374.7" fill="#426fab"><title>6 Feb 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.25s" x="130.0" y="392.0" fill="#426fab"><title>7 Feb 2026 · 1</title></rect>
+<rect class="lit" style="animation-delay:0.29s" x="147.3" y="288.0" fill="#7eafe4"><title>8 Feb 2026 · 6</title></rect>
+<rect class="lit" style="animation-delay:0.29s" x="147.3" y="305.3" fill="#7eafe4"><title>9 Feb 2026 · 3</title></rect>
+<rect class="lit" style="animation-delay:0.29s" x="147.3" y="322.7" fill="#7eafe4"><title>10 Feb 2026 · 7</title></rect>
+<rect x="147.3" y="340.0" fill="#294569"><title>11 Feb 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.29s" x="147.3" y="357.3" fill="#7eafe4"><title>12 Feb 2026 · 5</title></rect>
+<rect class="lit" style="animation-delay:0.29s" x="147.3" y="374.7" fill="#426fab"><title>13 Feb 2026 · 2</title></rect>
+<rect x="147.3" y="392.0" fill="#294569"><title>14 Feb 2026 · 0</title></rect>
+<rect x="164.7" y="288.0" fill="#294569"><title>15 Feb 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.34s" x="164.7" y="305.3" fill="#426fab"><title>16 Feb 2026 · 1</title></rect>
+<rect class="lit" style="animation-delay:0.34s" x="164.7" y="322.7" fill="#426fab"><title>17 Feb 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.34s" x="164.7" y="340.0" fill="#7eafe4"><title>18 Feb 2026 · 3</title></rect>
+<rect class="lit" style="animation-delay:0.34s" x="164.7" y="357.3" fill="#7eafe4"><title>19 Feb 2026 · 9</title></rect>
+<rect class="lit" style="animation-delay:0.34s" x="164.7" y="374.7" fill="#426fab"><title>20 Feb 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.34s" x="164.7" y="392.0" fill="#426fab"><title>21 Feb 2026 · 1</title></rect>
+<rect class="lit" style="animation-delay:0.38s" x="182.0" y="288.0" fill="#7eafe4"><title>22 Feb 2026 · 5</title></rect>
+<rect class="lit" style="animation-delay:0.38s" x="182.0" y="305.3" fill="#426fab"><title>23 Feb 2026 · 1</title></rect>
+<rect class="lit" style="animation-delay:0.38s" x="182.0" y="322.7" fill="#426fab"><title>24 Feb 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.38s" x="182.0" y="340.0" fill="#7eafe4"><title>25 Feb 2026 · 3</title></rect>
+<rect class="lit" style="animation-delay:0.38s" x="182.0" y="357.3" fill="#426fab"><title>26 Feb 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.38s" x="182.0" y="374.7" fill="#7eafe4"><title>27 Feb 2026 · 5</title></rect>
+<rect class="lit" style="animation-delay:0.38s" x="182.0" y="392.0" fill="#7eafe4"><title>28 Feb 2026 · 4</title></rect>
+<text class="month" x="199.3" y="278.0">Mar</text><rect class="lit" style="animation-delay:0.42s" x="199.3" y="288.0" fill="#426fab"><title>1 Mar 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.42s" x="199.3" y="305.3" fill="#426fab"><title>2 Mar 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.42s" x="199.3" y="322.7" fill="#7eafe4"><title>3 Mar 2026 · 5</title></rect>
+<rect class="lit" style="animation-delay:0.42s" x="199.3" y="340.0" fill="#7eafe4"><title>4 Mar 2026 · 6</title></rect>
+<rect class="lit" style="animation-delay:0.42s" x="199.3" y="357.3" fill="#7eafe4"><title>5 Mar 2026 · 5</title></rect>
+<rect class="lit" style="animation-delay:0.42s" x="199.3" y="374.7" fill="#7eafe4"><title>6 Mar 2026 · 4</title></rect>
+<rect class="lit" style="animation-delay:0.42s" x="199.3" y="392.0" fill="#ffb270"><title>7 Mar 2026 · 10</title></rect>
+<rect class="lit" style="animation-delay:0.46s" x="216.7" y="288.0" fill="#7eafe4"><title>8 Mar 2026 · 3</title></rect>
+<rect class="lit" style="animation-delay:0.46s" x="216.7" y="305.3" fill="#7eafe4"><title>9 Mar 2026 · 5</title></rect>
+<rect class="lit" style="animation-delay:0.46s" x="216.7" y="322.7" fill="#7eafe4"><title>10 Mar 2026 · 7</title></rect>
+<rect class="lit" style="animation-delay:0.46s" x="216.7" y="340.0" fill="#7eafe4"><title>11 Mar 2026 · 9</title></rect>
+<rect class="lit" style="animation-delay:0.46s" x="216.7" y="357.3" fill="#7eafe4"><title>12 Mar 2026 · 9</title></rect>
+<rect class="lit" style="animation-delay:0.46s" x="216.7" y="374.7" fill="#7eafe4"><title>13 Mar 2026 · 5</title></rect>
+<rect class="lit" style="animation-delay:0.46s" x="216.7" y="392.0" fill="#ffb270"><title>14 Mar 2026 · 10</title></rect>
+<rect class="lit" style="animation-delay:0.50s" x="234.0" y="288.0" fill="#426fab"><title>15 Mar 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.50s" x="234.0" y="305.3" fill="#7eafe4"><title>16 Mar 2026 · 8</title></rect>
+<rect class="lit" style="animation-delay:0.50s" x="234.0" y="322.7" fill="#426fab"><title>17 Mar 2026 · 1</title></rect>
+<rect class="lit" style="animation-delay:0.50s" x="234.0" y="340.0" fill="#7eafe4"><title>18 Mar 2026 · 3</title></rect>
+<rect class="lit" style="animation-delay:0.50s" x="234.0" y="357.3" fill="#7eafe4"><title>19 Mar 2026 · 4</title></rect>
+<rect x="234.0" y="374.7" fill="#294569"><title>20 Mar 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.50s" x="234.0" y="392.0" fill="#7eafe4"><title>21 Mar 2026 · 5</title></rect>
+<rect class="lit" style="animation-delay:0.55s" x="251.3" y="288.0" fill="#426fab"><title>22 Mar 2026 · 2</title></rect>
+<rect x="251.3" y="305.3" fill="#294569"><title>23 Mar 2026 · 0</title></rect>
+<rect x="251.3" y="322.7" fill="#294569"><title>24 Mar 2026 · 0</title></rect>
+<rect x="251.3" y="340.0" fill="#294569"><title>25 Mar 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.55s" x="251.3" y="357.3" fill="#426fab"><title>26 Mar 2026 · 2</title></rect>
+<rect x="251.3" y="374.7" fill="#294569"><title>27 Mar 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.55s" x="251.3" y="392.0" fill="#7eafe4"><title>28 Mar 2026 · 5</title></rect>
+<rect x="268.7" y="288.0" fill="#294569"><title>29 Mar 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.59s" x="268.7" y="305.3" fill="#7eafe4"><title>30 Mar 2026 · 3</title></rect>
+<rect class="lit" style="animation-delay:0.59s" x="268.7" y="322.7" fill="#7eafe4"><title>31 Mar 2026 · 7</title></rect>
+<rect class="lit" style="animation-delay:0.59s" x="268.7" y="340.0" fill="#426fab"><title>1 Apr 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.59s" x="268.7" y="357.3" fill="#426fab"><title>2 Apr 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.59s" x="268.7" y="374.7" fill="#7eafe4"><title>3 Apr 2026 · 4</title></rect>
+<rect class="lit" style="animation-delay:0.59s" x="268.7" y="392.0" fill="#426fab"><title>4 Apr 2026 · 2</title></rect>
+<text class="month" x="286.0" y="278.0">Apr</text><rect x="286.0" y="288.0" fill="#294569"><title>5 Apr 2026 · 0</title></rect>
+<rect x="286.0" y="305.3" fill="#294569"><title>6 Apr 2026 · 0</title></rect>
+<rect x="286.0" y="322.7" fill="#294569"><title>7 Apr 2026 · 0</title></rect>
+<rect x="286.0" y="340.0" fill="#294569"><title>8 Apr 2026 · 0</title></rect>
+<rect x="286.0" y="357.3" fill="#294569"><title>9 Apr 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.63s" x="286.0" y="374.7" fill="#7eafe4"><title>10 Apr 2026 · 8</title></rect>
+<rect x="286.0" y="392.0" fill="#294569"><title>11 Apr 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.67s" x="303.3" y="288.0" fill="#7eafe4"><title>12 Apr 2026 · 6</title></rect>
+<rect class="lit" style="animation-delay:0.67s" x="303.3" y="305.3" fill="#7eafe4"><title>13 Apr 2026 · 4</title></rect>
+<rect class="lit" style="animation-delay:0.67s" x="303.3" y="322.7" fill="#426fab"><title>14 Apr 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.67s" x="303.3" y="340.0" fill="#7eafe4"><title>15 Apr 2026 · 6</title></rect>
+<rect class="lit" style="animation-delay:0.67s" x="303.3" y="357.3" fill="#7eafe4"><title>16 Apr 2026 · 9</title></rect>
+<rect class="lit" style="animation-delay:0.67s" x="303.3" y="374.7" fill="#7eafe4"><title>17 Apr 2026 · 8</title></rect>
+<rect x="303.3" y="392.0" fill="#294569"><title>18 Apr 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.71s" x="320.7" y="288.0" fill="#7eafe4"><title>19 Apr 2026 · 4</title></rect>
+<rect class="lit" style="animation-delay:0.71s" x="320.7" y="305.3" fill="#7eafe4"><title>20 Apr 2026 · 5</title></rect>
+<rect class="lit" style="animation-delay:0.71s" x="320.7" y="322.7" fill="#7eafe4"><title>21 Apr 2026 · 8</title></rect>
+<rect class="lit" style="animation-delay:0.71s" x="320.7" y="340.0" fill="#7eafe4"><title>22 Apr 2026 · 6</title></rect>
+<rect x="320.7" y="357.3" fill="#294569"><title>23 Apr 2026 · 0</title></rect>
+<rect x="320.7" y="374.7" fill="#294569"><title>24 Apr 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.71s" x="320.7" y="392.0" fill="#7eafe4"><title>25 Apr 2026 · 8</title></rect>
+<rect class="lit" style="animation-delay:0.76s" x="338.0" y="288.0" fill="#ffb270"><title>26 Apr 2026 · 10</title></rect>
+<rect class="lit" style="animation-delay:0.76s" x="338.0" y="305.3" fill="#7eafe4"><title>27 Apr 2026 · 6</title></rect>
+<rect class="lit" style="animation-delay:0.76s" x="338.0" y="322.7" fill="#ffb270"><title>28 Apr 2026 · 16</title></rect>
+<rect x="338.0" y="340.0" fill="#294569"><title>29 Apr 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.76s" x="338.0" y="357.3" fill="#ffb270"><title>30 Apr 2026 · 12</title></rect>
+<rect class="lit" style="animation-delay:0.76s" x="338.0" y="374.7" fill="#ffb270"><title>1 May 2026 · 11</title></rect>
+<rect x="338.0" y="392.0" fill="#294569"><title>2 May 2026 · 0</title></rect>
+<text class="month" x="355.3" y="278.0">May</text><rect x="355.3" y="288.0" fill="#294569"><title>3 May 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.80s" x="355.3" y="305.3" fill="#ffb270"><title>4 May 2026 · 11</title></rect>
+<rect class="lit" style="animation-delay:0.80s" x="355.3" y="322.7" fill="#ffb270"><title>5 May 2026 · 11</title></rect>
+<rect class="lit" style="animation-delay:0.80s" x="355.3" y="340.0" fill="#7eafe4"><title>6 May 2026 · 9</title></rect>
+<rect class="lit" style="animation-delay:0.80s" x="355.3" y="357.3" fill="#7eafe4"><title>7 May 2026 · 9</title></rect>
+<rect class="lit" style="animation-delay:0.80s" x="355.3" y="374.7" fill="#426fab"><title>8 May 2026 · 1</title></rect>
+<rect class="lit" style="animation-delay:0.80s" x="355.3" y="392.0" fill="#7eafe4"><title>9 May 2026 · 9</title></rect>
+<rect class="lit" style="animation-delay:0.84s" x="372.7" y="288.0" fill="#ffb270"><title>10 May 2026 · 10</title></rect>
+<rect class="lit" style="animation-delay:0.84s" x="372.7" y="305.3" fill="#ffb270"><title>11 May 2026 · 12</title></rect>
+<rect class="lit" style="animation-delay:0.84s" x="372.7" y="322.7" fill="#426fab"><title>12 May 2026 · 2</title></rect>
+<rect class="lit" style="animation-delay:0.84s" x="372.7" y="340.0" fill="#7eafe4"><title>13 May 2026 · 6</title></rect>
+<rect class="lit" style="animation-delay:0.84s" x="372.7" y="357.3" fill="#ffb270"><title>14 May 2026 · 16</title></rect>
+<rect class="lit" style="animation-delay:0.84s" x="372.7" y="374.7" fill="#ffb270"><title>15 May 2026 · 11</title></rect>
+<rect class="lit" style="animation-delay:0.84s" x="372.7" y="392.0" fill="#7eafe4"><title>16 May 2026 · 6</title></rect>
+<rect class="lit" style="animation-delay:0.88s" x="390.0" y="288.0" fill="#ffb270"><title>17 May 2026 · 12</title></rect>
+<rect class="lit" style="animation-delay:0.88s" x="390.0" y="305.3" fill="#7eafe4"><title>18 May 2026 · 9</title></rect>
+<rect class="lit" style="animation-delay:0.88s" x="390.0" y="322.7" fill="#ffb270"><title>19 May 2026 · 11</title></rect>
+<rect class="lit" style="animation-delay:0.88s" x="390.0" y="340.0" fill="#ffb270"><title>20 May 2026 · 11</title></rect>
+<rect x="390.0" y="357.3" fill="#294569"><title>21 May 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:0.88s" x="390.0" y="374.7" fill="#ffb270"><title>22 May 2026 · 12</title></rect>
+<rect class="lit" style="animation-delay:0.88s" x="390.0" y="392.0" fill="#ffb270"><title>23 May 2026 · 10</title></rect>
+<rect class="lit" style="animation-delay:0.92s" x="407.3" y="288.0" fill="#ff6429"><title>24 May 2026 · 39</title></rect>
+<rect class="lit" style="animation-delay:0.92s" x="407.3" y="305.3" fill="#426fab"><title>25 May 2026 · 1</title></rect>
+<rect x="407.3" y="322.7" fill="#294569"><title>26 May 2026 · 0</title></rect>
+<rect x="407.3" y="340.0" fill="#294569"><title>27 May 2026 · 0</title></rect>
+<rect x="407.3" y="357.3" fill="#294569"><title>28 May 2026 · 0</title></rect>
+<rect x="407.3" y="374.7" fill="#294569"><title>29 May 2026 · 0</title></rect>
+<rect x="407.3" y="392.0" fill="#294569"><title>30 May 2026 · 0</title></rect>
+<rect x="424.7" y="288.0" fill="#294569"><title>31 May 2026 · 0</title></rect>
+<rect x="424.7" y="305.3" fill="#294569"><title>1 Jun 2026 · 0</title></rect>
+<rect x="424.7" y="322.7" fill="#294569"><title>2 Jun 2026 · 0</title></rect>
+<rect x="424.7" y="340.0" fill="#294569"><title>3 Jun 2026 · 0</title></rect>
+<rect x="424.7" y="357.3" fill="#294569"><title>4 Jun 2026 · 0</title></rect>
+<rect x="424.7" y="374.7" fill="#294569"><title>5 Jun 2026 · 0</title></rect>
+<rect x="424.7" y="392.0" fill="#294569"><title>6 Jun 2026 · 0</title></rect>
+<text class="month" x="442.0" y="278.0">Jun</text><rect x="442.0" y="288.0" fill="#294569"><title>7 Jun 2026 · 0</title></rect>
+<rect x="442.0" y="305.3" fill="#294569"><title>8 Jun 2026 · 0</title></rect>
+<rect x="442.0" y="322.7" fill="#294569"><title>9 Jun 2026 · 0</title></rect>
+<rect x="442.0" y="340.0" fill="#294569"><title>10 Jun 2026 · 0</title></rect>
+<rect x="442.0" y="357.3" fill="#294569"><title>11 Jun 2026 · 0</title></rect>
+<rect x="442.0" y="374.7" fill="#294569"><title>12 Jun 2026 · 0</title></rect>
+<rect x="442.0" y="392.0" fill="#294569"><title>13 Jun 2026 · 0</title></rect>
+<rect x="459.3" y="288.0" fill="#294569"><title>14 Jun 2026 · 0</title></rect>
+<rect x="459.3" y="305.3" fill="#294569"><title>15 Jun 2026 · 0</title></rect>
+<rect x="459.3" y="322.7" fill="#294569"><title>16 Jun 2026 · 0</title></rect>
+<rect x="459.3" y="340.0" fill="#294569"><title>17 Jun 2026 · 0</title></rect>
+<rect x="459.3" y="357.3" fill="#294569"><title>18 Jun 2026 · 0</title></rect>
+<rect x="459.3" y="374.7" fill="#294569"><title>19 Jun 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.05s" x="459.3" y="392.0" fill="#7eafe4"><title>20 Jun 2026 · 3</title></rect>
+<rect x="476.7" y="288.0" fill="#294569"><title>21 Jun 2026 · 0</title></rect>
+<rect x="476.7" y="305.3" fill="#294569"><title>22 Jun 2026 · 0</title></rect>
+<rect x="476.7" y="322.7" fill="#294569"><title>23 Jun 2026 · 0</title></rect>
+<rect x="476.7" y="340.0" fill="#294569"><title>24 Jun 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.09s" x="476.7" y="357.3" fill="#7eafe4"><title>25 Jun 2026 · 5</title></rect>
+<rect x="476.7" y="374.7" fill="#294569"><title>26 Jun 2026 · 0</title></rect>
+<rect x="476.7" y="392.0" fill="#294569"><title>27 Jun 2026 · 0</title></rect>
+<rect x="26.0" y="455.3" fill="#294569"><title>28 Jun 2026 · 0</title></rect>
+<rect x="26.0" y="472.7" fill="#294569"><title>29 Jun 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.13s" x="26.0" y="490.0" fill="#ff6429"><title>30 Jun 2026 · 119</title></rect>
+<rect class="lit" style="animation-delay:1.13s" x="26.0" y="507.3" fill="#7eafe4"><title>1 Jul 2026 · 4</title></rect>
+<rect class="lit" style="animation-delay:1.13s" x="26.0" y="524.7" fill="#426fab"><title>2 Jul 2026 · 1</title></rect>
+<rect x="26.0" y="542.0" fill="#294569"><title>3 Jul 2026 · 0</title></rect>
+<rect x="26.0" y="559.3" fill="#294569"><title>4 Jul 2026 · 0</title></rect>
+<text class="month" x="43.3" y="445.3">Jul</text><rect x="43.3" y="455.3" fill="#294569"><title>5 Jul 2026 · 0</title></rect>
+<rect x="43.3" y="472.7" fill="#294569"><title>6 Jul 2026 · 0</title></rect>
+<rect x="43.3" y="490.0" fill="#294569"><title>7 Jul 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.18s" x="43.3" y="507.3" fill="#7eafe4"><title>8 Jul 2026 · 7</title></rect>
+<rect class="lit" style="animation-delay:1.18s" x="43.3" y="524.7" fill="#ff6429"><title>9 Jul 2026 · 57</title></rect>
+<rect x="43.3" y="542.0" fill="#294569"><title>10 Jul 2026 · 0</title></rect>
+<rect x="43.3" y="559.3" fill="#294569"><title>11 Jul 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.22s" x="60.7" y="455.3" fill="#7eafe4"><title>12 Jul 2026 · 6</title></rect>
+<rect x="60.7" y="472.7" fill="#294569"><title>13 Jul 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.22s" x="60.7" y="490.0" fill="#7eafe4"><title>14 Jul 2026 · 4</title></rect>
+<rect x="60.7" y="507.3" fill="#294569"><title>15 Jul 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.22s" x="60.7" y="524.7" fill="#ffb270"><title>16 Jul 2026 · 16</title></rect>
+<rect class="lit" style="animation-delay:1.22s" x="60.7" y="542.0" fill="#7eafe4"><title>17 Jul 2026 · 5</title></rect>
+<rect class="lit" style="animation-delay:1.22s" x="60.7" y="559.3" fill="#426fab"><title>18 Jul 2026 · 2</title></rect>
+<rect x="78.0" y="455.3" fill="#294569"><title>19 Jul 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.26s" x="78.0" y="472.7" fill="#7eafe4"><title>20 Jul 2026 · 8</title></rect>
+<rect class="lit" style="animation-delay:1.26s" x="78.0" y="490.0" fill="#ffb270"><title>21 Jul 2026 · 10</title></rect>
+<rect x="78.0" y="507.3" fill="#294569"><title>22 Jul 2026 · 0</title></rect>
+<rect x="78.0" y="524.7" fill="#294569"><title>23 Jul 2026 · 0</title></rect>
+<rect x="78.0" y="542.0" fill="#294569"><title>24 Jul 2026 · 0</title></rect>
+<rect x="78.0" y="559.3" fill="#294569"><title>25 Jul 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.30s" x="95.3" y="455.3" fill="#426fab"><title>26 Jul 2026 · 1</title></rect>
+<rect class="lit" style="animation-delay:1.30s" x="95.3" y="472.7" fill="#ffb270"><title>27 Jul 2026 · 16</title></rect>
+<rect class="lit" style="animation-delay:1.30s" x="95.3" y="490.0" fill="#7eafe4"><title>28 Jul 2026 · 4</title></rect>
+<rect x="95.3" y="507.3" fill="#294569"><title>29 Jul 2026 · 0</title></rect>
+<rect x="95.3" y="524.7" fill="#294569"><title>30 Jul 2026 · 0</title></rect>
+<rect x="95.3" y="542.0" fill="#294569"><title>31 Jul 2026 · 0</title></rect>
+<rect x="95.3" y="559.3" fill="#294569"><title>1 Aug 2026 · 0</title></rect>
+<text class="month" x="112.7" y="445.3">Aug</text><rect x="112.7" y="455.3" fill="#294569"><title>2 Aug 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.34s" x="112.7" y="472.7" fill="#ffb270"><title>3 Aug 2026 · 27</title></rect>
+<rect x="112.7" y="490.0" fill="#294569"><title>4 Aug 2026 · 0</title></rect>
+<rect x="112.7" y="507.3" fill="#294569"><title>5 Aug 2026 · 0</title></rect>
+<rect x="112.7" y="524.7" fill="#294569"><title>6 Aug 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.34s" x="112.7" y="542.0" fill="#426fab"><title>7 Aug 2026 · 2</title></rect>
+<rect x="112.7" y="559.3" fill="#294569"><title>8 Aug 2026 · 0</title></rect>
+<rect x="130.0" y="455.3" fill="#294569"><title>9 Aug 2026 · 0</title></rect>
+<rect x="130.0" y="472.7" fill="#294569"><title>10 Aug 2026 · 0</title></rect>
+<rect x="130.0" y="490.0" fill="#294569"><title>11 Aug 2026 · 0</title></rect>
+<rect x="130.0" y="507.3" fill="#294569"><title>12 Aug 2026 · 0</title></rect>
+<rect x="130.0" y="524.7" fill="#294569"><title>13 Aug 2026 · 0</title></rect>
+<rect x="130.0" y="542.0" fill="#294569"><title>14 Aug 2026 · 0</title></rect>
+<rect x="130.0" y="559.3" fill="#294569"><title>15 Aug 2026 · 0</title></rect>
+<rect x="147.3" y="455.3" fill="#294569"><title>16 Aug 2026 · 0</title></rect>
+<rect x="147.3" y="472.7" fill="#294569"><title>17 Aug 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.43s" x="147.3" y="490.0" fill="#ffb270"><title>18 Aug 2026 · 10</title></rect>
+<rect class="lit" style="animation-delay:1.43s" x="147.3" y="507.3" fill="#426fab"><title>19 Aug 2026 · 1</title></rect>
+<rect x="147.3" y="524.7" fill="#294569"><title>20 Aug 2026 · 0</title></rect>
+<rect x="147.3" y="542.0" fill="#294569"><title>21 Aug 2026 · 0</title></rect>
+<rect x="147.3" y="559.3" fill="#294569"><title>22 Aug 2026 · 0</title></rect>
+<rect x="164.7" y="455.3" fill="#294569"><title>23 Aug 2026 · 0</title></rect>
+<rect x="164.7" y="472.7" fill="#294569"><title>24 Aug 2026 · 0</title></rect>
+<rect x="164.7" y="490.0" fill="#294569"><title>25 Aug 2026 · 0</title></rect>
+<rect x="164.7" y="507.3" fill="#294569"><title>26 Aug 2026 · 0</title></rect>
+<rect x="164.7" y="524.7" fill="#294569"><title>27 Aug 2026 · 0</title></rect>
+<rect x="164.7" y="542.0" fill="#294569"><title>28 Aug 2026 · 0</title></rect>
+<rect x="164.7" y="559.3" fill="#294569"><title>29 Aug 2026 · 0</title></rect>
+<rect x="182.0" y="455.3" fill="#294569"><title>30 Aug 2026 · 0</title></rect>
+<rect x="182.0" y="472.7" fill="#294569"><title>31 Aug 2026 · 0</title></rect>
+<rect x="182.0" y="490.0" fill="#294569"><title>1 Sept 2026 · 0</title></rect>
+<rect x="182.0" y="507.3" fill="#294569"><title>2 Sept 2026 · 0</title></rect>
+<rect x="182.0" y="524.7" fill="#294569"><title>3 Sept 2026 · 0</title></rect>
+<rect x="182.0" y="542.0" fill="#294569"><title>4 Sept 2026 · 0</title></rect>
+<rect x="182.0" y="559.3" fill="#294569"><title>5 Sept 2026 · 0</title></rect>
+<text class="month" x="199.3" y="445.3">Sep</text><rect x="199.3" y="455.3" fill="#294569"><title>6 Sept 2026 · 0</title></rect>
+<rect x="199.3" y="472.7" fill="#294569"><title>7 Sept 2026 · 0</title></rect>
+<rect x="199.3" y="490.0" fill="#294569"><title>8 Sept 2026 · 0</title></rect>
+<rect x="199.3" y="507.3" fill="#294569"><title>9 Sept 2026 · 0</title></rect>
+<rect x="199.3" y="524.7" fill="#294569"><title>10 Sept 2026 · 0</title></rect>
+<rect x="199.3" y="542.0" fill="#294569"><title>11 Sept 2026 · 0</title></rect>
+<rect x="199.3" y="559.3" fill="#294569"><title>12 Sept 2026 · 0</title></rect>
+<rect x="216.7" y="455.3" fill="#294569"><title>13 Sept 2026 · 0</title></rect>
+<rect x="216.7" y="472.7" fill="#294569"><title>14 Sept 2026 · 0</title></rect>
+<rect x="216.7" y="490.0" fill="#294569"><title>15 Sept 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.60s" x="216.7" y="507.3" fill="#426fab"><title>16 Sept 2026 · 1</title></rect>
+<rect class="lit" style="animation-delay:1.60s" x="216.7" y="524.7" fill="#7eafe4"><title>17 Sept 2026 · 5</title></rect>
+<rect x="216.7" y="542.0" fill="#294569"><title>18 Sept 2026 · 0</title></rect>
+<rect x="216.7" y="559.3" fill="#294569"><title>19 Sept 2026 · 0</title></rect>
+<rect x="234.0" y="455.3" fill="#294569"><title>20 Sept 2026 · 0</title></rect>
+<rect x="234.0" y="472.7" fill="#294569"><title>21 Sept 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.64s" x="234.0" y="490.0" fill="#7eafe4"><title>22 Sept 2026 · 5</title></rect>
+<rect x="234.0" y="507.3" fill="#294569"><title>23 Sept 2026 · 0</title></rect>
+<rect x="234.0" y="524.7" fill="#294569"><title>24 Sept 2026 · 0</title></rect>
+<rect x="234.0" y="542.0" fill="#294569"><title>25 Sept 2026 · 0</title></rect>
+<rect x="234.0" y="559.3" fill="#294569"><title>26 Sept 2026 · 0</title></rect>
+<rect x="251.3" y="455.3" fill="#294569"><title>27 Sept 2026 · 0</title></rect>
+<rect x="251.3" y="472.7" fill="#294569"><title>28 Sept 2026 · 0</title></rect>
+<rect x="251.3" y="490.0" fill="#294569"><title>29 Sept 2026 · 0</title></rect>
+<rect x="251.3" y="507.3" fill="#294569"><title>30 Sept 2026 · 0</title></rect>
+<rect x="251.3" y="524.7" fill="#294569"><title>1 Oct 2026 · 0</title></rect>
+<rect x="251.3" y="542.0" fill="#294569"><title>2 Oct 2026 · 0</title></rect>
+<rect x="251.3" y="559.3" fill="#294569"><title>3 Oct 2026 · 0</title></rect>
+<text class="month" x="268.7" y="445.3">Oct</text><rect x="268.7" y="455.3" fill="#294569"><title>4 Oct 2026 · 0</title></rect>
+<rect x="268.7" y="472.7" fill="#294569"><title>5 Oct 2026 · 0</title></rect>
+<rect x="268.7" y="490.0" fill="#294569"><title>6 Oct 2026 · 0</title></rect>
+<rect x="268.7" y="507.3" fill="#294569"><title>7 Oct 2026 · 0</title></rect>
+<rect x="268.7" y="524.7" fill="#294569"><title>8 Oct 2026 · 0</title></rect>
+<rect x="268.7" y="542.0" fill="#294569"><title>9 Oct 2026 · 0</title></rect>
+<rect x="268.7" y="559.3" fill="#294569"><title>10 Oct 2026 · 0</title></rect>
+<rect x="286.0" y="455.3" fill="#294569"><title>11 Oct 2026 · 0</title></rect>
+<rect x="286.0" y="472.7" fill="#294569"><title>12 Oct 2026 · 0</title></rect>
+<rect x="286.0" y="490.0" fill="#294569"><title>13 Oct 2026 · 0</title></rect>
+<rect x="286.0" y="507.3" fill="#294569"><title>14 Oct 2026 · 0</title></rect>
+<rect x="286.0" y="524.7" fill="#294569"><title>15 Oct 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.76s" x="286.0" y="542.0" fill="#7eafe4"><title>16 Oct 2026 · 6</title></rect>
+<rect class="lit" style="animation-delay:1.76s" x="286.0" y="559.3" fill="#426fab"><title>17 Oct 2026 · 1</title></rect>
+<rect x="303.3" y="455.3" fill="#294569"><title>18 Oct 2026 · 0</title></rect>
+<rect x="303.3" y="472.7" fill="#294569"><title>19 Oct 2026 · 0</title></rect>
+<rect x="303.3" y="490.0" fill="#294569"><title>20 Oct 2026 · 0</title></rect>
+<rect x="303.3" y="507.3" fill="#294569"><title>21 Oct 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:1.81s" x="303.3" y="524.7" fill="#426fab"><title>22 Oct 2026 · 1</title></rect>
+<rect x="303.3" y="542.0" fill="#294569"><title>23 Oct 2026 · 0</title></rect>
+<rect x="303.3" y="559.3" fill="#294569"><title>24 Oct 2026 · 0</title></rect>
+<rect x="320.7" y="455.3" fill="#294569"><title>25 Oct 2026 · 0</title></rect>
+<rect x="320.7" y="472.7" fill="#294569"><title>26 Oct 2026 · 0</title></rect>
+<rect x="320.7" y="490.0" fill="#294569"><title>27 Oct 2026 · 0</title></rect>
+<rect x="320.7" y="507.3" fill="#294569"><title>28 Oct 2026 · 0</title></rect>
+<rect x="320.7" y="524.7" fill="#294569"><title>29 Oct 2026 · 0</title></rect>
+<rect x="320.7" y="542.0" fill="#294569"><title>30 Oct 2026 · 0</title></rect>
+<rect x="320.7" y="559.3" fill="#294569"><title>31 Oct 2026 · 0</title></rect>
+<text class="month" x="338.0" y="445.3">Nov</text><rect x="338.0" y="455.3" fill="#294569"><title>1 Nov 2026 · 0</title></rect>
+<rect x="338.0" y="472.7" fill="#294569"><title>2 Nov 2026 · 0</title></rect>
+<rect x="338.0" y="490.0" fill="#294569"><title>3 Nov 2026 · 0</title></rect>
+<rect x="338.0" y="507.3" fill="#294569"><title>4 Nov 2026 · 0</title></rect>
+<rect x="338.0" y="524.7" fill="#294569"><title>5 Nov 2026 · 0</title></rect>
+<rect x="338.0" y="542.0" fill="#294569"><title>6 Nov 2026 · 0</title></rect>
+<rect x="338.0" y="559.3" fill="#294569"><title>7 Nov 2026 · 0</title></rect>
+<rect x="355.3" y="455.3" fill="#294569"><title>8 Nov 2026 · 0</title></rect>
+<rect x="355.3" y="472.7" fill="#294569"><title>9 Nov 2026 · 0</title></rect>
+<rect x="355.3" y="490.0" fill="#294569"><title>10 Nov 2026 · 0</title></rect>
+<rect x="355.3" y="507.3" fill="#294569"><title>11 Nov 2026 · 0</title></rect>
+<rect x="355.3" y="524.7" fill="#294569"><title>12 Nov 2026 · 0</title></rect>
+<rect x="355.3" y="542.0" fill="#294569"><title>13 Nov 2026 · 0</title></rect>
+<rect x="355.3" y="559.3" fill="#294569"><title>14 Nov 2026 · 0</title></rect>
+<rect x="372.7" y="455.3" fill="#294569"><title>15 Nov 2026 · 0</title></rect>
+<rect x="372.7" y="472.7" fill="#294569"><title>16 Nov 2026 · 0</title></rect>
+<rect x="372.7" y="490.0" fill="#294569"><title>17 Nov 2026 · 0</title></rect>
+<rect x="372.7" y="507.3" fill="#294569"><title>18 Nov 2026 · 0</title></rect>
+<rect x="372.7" y="524.7" fill="#294569"><title>19 Nov 2026 · 0</title></rect>
+<rect x="372.7" y="542.0" fill="#294569"><title>20 Nov 2026 · 0</title></rect>
+<rect x="372.7" y="559.3" fill="#294569"><title>21 Nov 2026 · 0</title></rect>
+<rect x="390.0" y="455.3" fill="#294569"><title>22 Nov 2026 · 0</title></rect>
+<rect x="390.0" y="472.7" fill="#294569"><title>23 Nov 2026 · 0</title></rect>
+<rect x="390.0" y="490.0" fill="#294569"><title>24 Nov 2026 · 0</title></rect>
+<rect x="390.0" y="507.3" fill="#294569"><title>25 Nov 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:2.02s" x="390.0" y="524.7" fill="#7eafe4"><title>26 Nov 2026 · 3</title></rect>
+<rect x="390.0" y="542.0" fill="#294569"><title>27 Nov 2026 · 0</title></rect>
+<rect x="390.0" y="559.3" fill="#294569"><title>28 Nov 2026 · 0</title></rect>
+<rect x="407.3" y="455.3" fill="#294569"><title>29 Nov 2026 · 0</title></rect>
+<rect x="407.3" y="472.7" fill="#294569"><title>30 Nov 2026 · 0</title></rect>
+<rect x="407.3" y="490.0" fill="#294569"><title>1 Dec 2026 · 0</title></rect>
+<rect x="407.3" y="507.3" fill="#294569"><title>2 Dec 2026 · 0</title></rect>
+<rect x="407.3" y="524.7" fill="#294569"><title>3 Dec 2026 · 0</title></rect>
+<rect x="407.3" y="542.0" fill="#294569"><title>4 Dec 2026 · 0</title></rect>
+<rect x="407.3" y="559.3" fill="#294569"><title>5 Dec 2026 · 0</title></rect>
+<text class="month" x="424.7" y="445.3">Dec</text><rect x="424.7" y="455.3" fill="#294569"><title>6 Dec 2026 · 0</title></rect>
+<rect x="424.7" y="472.7" fill="#294569"><title>7 Dec 2026 · 0</title></rect>
+<rect x="424.7" y="490.0" fill="#294569"><title>8 Dec 2026 · 0</title></rect>
+<rect x="424.7" y="507.3" fill="#294569"><title>9 Dec 2026 · 0</title></rect>
+<rect x="424.7" y="524.7" fill="#294569"><title>10 Dec 2026 · 0</title></rect>
+<rect x="424.7" y="542.0" fill="#294569"><title>11 Dec 2026 · 0</title></rect>
+<rect x="424.7" y="559.3" fill="#294569"><title>12 Dec 2026 · 0</title></rect>
+<rect x="442.0" y="455.3" fill="#294569"><title>13 Dec 2026 · 0</title></rect>
+<rect x="442.0" y="472.7" fill="#294569"><title>14 Dec 2026 · 0</title></rect>
+<rect x="442.0" y="490.0" fill="#294569"><title>15 Dec 2026 · 0</title></rect>
+<rect x="442.0" y="507.3" fill="#294569"><title>16 Dec 2026 · 0</title></rect>
+<rect x="442.0" y="524.7" fill="#294569"><title>17 Dec 2026 · 0</title></rect>
+<rect x="442.0" y="542.0" fill="#294569"><title>18 Dec 2026 · 0</title></rect>
+<rect x="442.0" y="559.3" fill="#294569"><title>19 Dec 2026 · 0</title></rect>
+<rect x="459.3" y="455.3" fill="#294569"><title>20 Dec 2026 · 0</title></rect>
+<rect x="459.3" y="472.7" fill="#294569"><title>21 Dec 2026 · 0</title></rect>
+<rect x="459.3" y="490.0" fill="#294569"><title>22 Dec 2026 · 0</title></rect>
+<rect x="459.3" y="507.3" fill="#294569"><title>23 Dec 2026 · 0</title></rect>
+<rect class="lit" style="animation-delay:2.18s" x="459.3" y="524.7" fill="#426fab"><title>24 Dec 2026 · 1</title></rect>
+<rect class="lit" style="animation-delay:2.18s" x="459.3" y="542.0" fill="#ff6429"><title>25 Dec 2026 · 75</title></rect>
+</g>
+<g transform="translate(296 636)"><text>Less</text>
+<rect x="54" y="-15" width="16" height="16" rx="3" fill="#294569"/><rect x="75" y="-15" width="16" height="16" rx="3" fill="#426fab"/><rect x="96" y="-15" width="16" height="16" rx="3" fill="#7eafe4"/><rect x="117" y="-15" width="16" height="16" rx="3" fill="#ffb270"/><rect x="138" y="-15" width="16" height="16" rx="3" fill="#ff6429"/>
+<text x="166">More</text></g>
+</svg>
