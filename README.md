@@ -19,10 +19,7 @@ I’m open to **AI/ML and software engineering internships** and research collab
 ## On GitHub
 
 <!-- activity:start -->
-<a href="https://github.com/Akhils696?tab=repositories"><picture>
-  <source media="(max-width: 600px)" srcset="./assets/activity-mobile.svg">
-  <img src="./assets/activity.svg" width="100%" alt="963 contributions from 2025-12-21 to 2026-12-25. 21 public repositories, 646 indexed commits and 30 merged pull requests.">
-</picture></a>
+<a href="https://github.com/Akhils696?tab=repositories"><picture><source media="(max-width: 600px)" srcset="./assets/activity-mobile.svg"><img src="./assets/activity.svg" width="100%" alt="963 contributions from 2025-12-21 to 2026-12-25. 21 public repositories, 646 indexed commits and 30 merged pull requests."></picture></a>
 
 Updated **2026-12-25 UTC** · [21 public repositories](https://github.com/Akhils696?tab=repositories) including 1 fork. The most common primary languages are Python (9) and TypeScript (4).
 

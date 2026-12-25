@@ -130,10 +130,7 @@ const old = await readFile("README.md", "utf8");
 const start = "<!-- activity:start -->",
   finish = "<!-- activity:end -->";
 assert(old.includes(start) && old.indexOf(finish) > old.indexOf(start));
-const stats = `<a href="https://github.com/${owner}?tab=repositories"><picture>
-  <source media="(max-width: 600px)" srcset="./assets/activity-mobile.svg">
-  <img src="./assets/activity.svg" width="100%" alt="${total} contributions from ${data.start} to ${end}. ${repos.length} public repositories, ${commits} indexed commits and ${merged} merged pull requests.">
-</picture></a>
+const stats = `<a href="https://github.com/${owner}?tab=repositories"><picture><source media="(max-width: 600px)" srcset="./assets/activity-mobile.svg"><img src="./assets/activity.svg" width="100%" alt="${total} contributions from ${data.start} to ${end}. ${repos.length} public repositories, ${commits} indexed commits and ${merged} merged pull requests."></picture></a>
 
 Updated **${today} UTC** · [${repos.length} public repositories](https://github.com/${owner}?tab=repositories) including ${forks} fork${forks === 1 ? "" : "s"}. The most common primary languages are ${languages}.
 
