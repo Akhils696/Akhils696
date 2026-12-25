@@ -18,8 +18,8 @@ I’m open to **AI/ML and software engineering internships** and research collab
 
 ## Selected projects
 
-<a href="https://github.com/Akhils696/Price-Pilot-AI"><img src="./assets/pricing.svg" width="49%" alt="PricePilot AI — revenue and order dashboard"></a>
-<a href="https://github.com/Akhils696/TrustLens-Sprint-Four-Hack"><img src="./assets/trust.svg" width="49%" alt="TrustLens — an explanation for a flagged name"></a>
+<a href="https://github.com/Akhils696/Price-Pilot-AI"><img src="./assets/pricing.svg" width="49%" alt="PricePilot AI — revenue dashboard and price engine"></a>
+<a href="https://github.com/Akhils696/TrustLens-Sprint-Four-Hack"><img src="./assets/trust.svg" width="49%" alt="TrustLens — flagged name explanation and review workflow"></a>
 
 **[PricePilot AI](https://github.com/Akhils696/Price-Pilot-AI)** · Pricing and demand forecasting<br>
 I led the integration of pricing models with a Flask API and dashboard for Infosys Springboard Team 1. Retailers can compare eight pricing strategies and test what happens to margins when costs change. The [forecasting pipeline](https://github.com/Akhils696/Price-Pilot-AI/blob/main/src/train_demand_forecast.py) holds out the most recent 20% of days for evaluation.
@@ -64,6 +64,8 @@ I adapted [OpenMedLab’s architecture](https://github.com/openmedlab/Swin-UMamb
 ### [Airfoil self-noise](https://github.com/Akhils696/Airfoil-Self-Noise-prediction) · Explainable regression
 
 I compared six models for predicting sound pressure. A neural network trained on the errors of a linear model achieved the lowest [reported test RMSE](https://github.com/Akhils696/Airfoil-Self-Noise-prediction/blob/main/metrics_summary.md), **1.5826** across 265 test samples. [Compare the models interactively](https://akhil-696-portfolio.vercel.app/#airfoil-demo).
+
+<a href="https://akhil-696-portfolio.vercel.app/#airfoil-demo"><img src="./assets/airfoil.svg" width="100%" alt="Test RMSE, lower is better. Linear + MLP 1.5826, MLP 3.0150, Linear 4.3512, Ridge 4.4062, Elastic Net 5.2637, Lasso 5.2675. Open the interactive comparison."></a>
 
 ### [Drinking water scarcity in Kolundurai Village](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5678442) · Field research
 

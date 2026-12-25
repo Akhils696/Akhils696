@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" width="720" height="392" role="img" aria-labelledby="title">
+  <title id="title">Airfoil self-noise prediction. Test RMSE for six models, lowest first.</title>
+  <style>
+    text { fill:#ebf2ff; font:22px Arial,sans-serif }
+    @media (prefers-reduced-motion:no-preference) {
+      rect.bar { transform-box:fill-box; animation:grow 1.3s cubic-bezier(.2,.7,.3,1) backwards }
+      .current { animation:flow 2.4s linear 2 }
+    }
+    @keyframes grow { from { transform:scaleX(0) } }
+    @keyframes flow { to { stroke-dashoffset:-240 } }
+  </style>
+  <rect width="720" height="392" rx="18" fill="#10284b"/>
+  <text x="26" y="45" style="font-weight:bold;font-size:26px">Test RMSE</text>
+  <text x="26" y="78" style="fill:#bdd5f3">Lower is better</text>
+  <g transform="translate(290 0)">
+    <path fill="#ff753e" d="M111 53Q125 20 318 63Q94 71 111 53"/>
+    <path class="current" fill="none" stroke="#9dc3f4" stroke-width="2" stroke-dasharray="20 10"
+      d="M0 43C90 43 98 2 236 32S353 60 430 59 M0 52C112 52 82 7 230 39S360 64 430 66 M0 61C132 61 52 82 242 74L430 73 M0 70C120 70 50 92 242 82L430 81"/>
+  </g>
+  <path d="M26 101H694" stroke="#355277"/>
+  <g transform="translate(26 140)">
+    <text>Linear + MLP</text>
+    <rect class="bar" style="animation-delay:0ms" x="168" y="-15" width="120.28" height="15" rx="7.5" fill="#ff753e"/>
+    <text x="668" text-anchor="end">1.5826</text>
+  </g>
+  <g transform="translate(26 185)">
+    <text>MLP</text>
+    <rect class="bar" style="animation-delay:130ms" x="168" y="-15" width="229.14" height="15" rx="7.5" fill="#89b8ef"/>
+    <text x="668" text-anchor="end">3.0150</text>
+  </g>
+  <g transform="translate(26 230)">
+    <text>Linear</text>
+    <rect class="bar" style="animation-delay:260ms" x="168" y="-15" width="330.69" height="15" rx="7.5" fill="#89b8ef"/>
+    <text x="668" text-anchor="end">4.3512</text>
+  </g>
+  <g transform="translate(26 275)">
+    <text>Ridge</text>
+    <rect class="bar" style="animation-delay:390ms" x="168" y="-15" width="334.87" height="15" rx="7.5" fill="#89b8ef"/>
+    <text x="668" text-anchor="end">4.4062</text>
+  </g>
+  <g transform="translate(26 320)">
+    <text>Elastic Net</text>
+    <rect class="bar" style="animation-delay:520ms" x="168" y="-15" width="400.04" height="15" rx="7.5" fill="#89b8ef"/>
+    <text x="668" text-anchor="end">5.2637</text>
+  </g>
+  <g transform="translate(26 365)">
+    <text>Lasso</text>
+    <rect class="bar" style="animation-delay:650ms" x="168" y="-15" width="400.33" height="15" rx="7.5" fill="#89b8ef"/>
+    <text x="668" text-anchor="end">5.2675</text>
+  </g>
+</svg>
