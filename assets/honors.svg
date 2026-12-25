@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180">
+<title>Academic record and four open hackathons</title>
+<style>
+ text{fill:#102341;font:600 22px Arial,sans-serif}
+ .headline{font:bold 37px Arial,sans-serif;letter-spacing:-1.6px}
+ @media(prefers-reduced-motion:no-preference){.badge{animation:award 1.5s ease-out;transform-origin:35px 10px}}
+ @keyframes award{0%{transform:translateY(-150px)}45%{transform:rotate(13deg)}70%{transform:rotate(-8deg)}}
+</style>
+<defs><clipPath id="panel"><rect width="720" height="180" rx="18"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect width="720" height="180" fill="#fff1d9"/>
+<g transform="translate(442 31)">
+<g class="badge"><path fill="#194887" d="M12 60 0 122 35 101 69 122 56 60Z"/><circle cx="35" cy="36" r="40" fill="#fc621d"/>
+<path fill="#fff2d6" d="M35 7 43 27 64 28 48 42 53 64 35 51 17 64 22 42 6 28 27 27Z"/></g></g>
+<text x="606" y="98" text-anchor="middle" style="font-size:78px">4</text>
+<text x="606" y="135" text-anchor="middle">hackathons</text>
+<path d="M30 51h34" stroke="#fa6428" stroke-width="4"/>
+<text x="78" y="58">Milestones</text>
+<text class="headline" x="28" y="116">8.3 / 10 CGPA</text>
+</g>
+</svg>

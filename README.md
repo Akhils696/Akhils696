@@ -33,11 +33,12 @@ Through **24 December 2026**, GitHub indexed [639 commits I authored in my publi
 
 ## Selected projects
 
-<a href="https://github.com/Akhils696/Price-Pilot-AI"><img src="./assets/pricing.svg" width="49%" alt="PricePilot AI — revenue dashboard and price engine"></a>
-<a href="https://github.com/Akhils696/TrustLens-Sprint-Four-Hack"><img src="./assets/trust.svg" width="49%" alt="TrustLens — flagged name explanation and review workflow"></a>
+<a href="https://github.com/Akhils696/Price-Pilot-AI"><img src="./assets/pricing.svg" width="100%" alt="PricePilot AI — revenue dashboard and price engine"></a>
 
 **[PricePilot AI](https://github.com/Akhils696/Price-Pilot-AI)** · Pricing and demand forecasting<br>
 I led the integration of pricing models with a Flask API and dashboard for Infosys Springboard Team 1. Retailers can compare eight pricing strategies and test what happens to margins when costs change. The [forecasting pipeline](https://github.com/Akhils696/Price-Pilot-AI/blob/main/src/train_demand_forecast.py) holds out the most recent 20% of days for evaluation.
+
+<a href="https://github.com/Akhils696/TrustLens-Sprint-Four-Hack"><img src="./assets/trust.svg" width="100%" alt="TrustLens — flagged name explanation and review workflow"></a>
 
 **[TrustLens](https://github.com/Akhils696/TrustLens-Sprint-Four-Hack)** · Document privacy<br>
 What if a redaction tool misses a name? I built a review flow where readers can question unmarked text, inspect the explanation and correct a decision before exporting a PDF. The [review workspace](https://github.com/Akhils696/TrustLens-Sprint-Four-Hack/blob/main/src/app/review/page.tsx) connects Next.js to FastAPI and Gemini.
@@ -48,6 +49,12 @@ When two people try to book the last slot, a version check catches the stale wri
 - **[RAPID-100](https://github.com/Akhils696/rapid100-ai-dispatch)** — Emergency dispatch prototype with Whisper transcription, incident classification and a React dashboard. Includes a simulation mode.
 - **[Aurentra](https://github.com/Akhils696/Aurentra)** — A Next.js studio site with scroll-linked device mockups, service pages and a guided inquiry form.
 - **[Student Planner](https://github.com/Akhils696/Student-Manager)** — A React and Redux workspace for student records, task assignments and deadlines, backed by Express and MongoDB.
+
+## Engineering notebook
+
+<a href="https://akhil-696-portfolio.vercel.app/#experiments"><img src="./assets/notebook.svg" width="100%" alt="Engineering notebook — embedded systems and experiments"></a>
+
+I’ve explored how an ESP32 can detect a shake and how a visit recorder could keep working when a network drops. [Read my design and simulation notes](https://akhil-696-portfolio.vercel.app/#experiments).
 
 <details>
 <summary><strong>More prototypes, embedded systems and earlier work</strong></summary>
@@ -60,7 +67,29 @@ When two people try to book the last slot, a version check catches the stale wri
 
 </details>
 
+## Technical skills
+
+<a href="https://akhil-696-portfolio.vercel.app/#engineering"><img src="./assets/toolkit.svg" width="100%" alt="Skills and examples from my repositories"></a>
+
+- **Languages** · Python, TypeScript, JavaScript, C#, Java, C, Embedded C and shell scripting
+- **Machine learning** · PyTorch, OpenCV, SAM3, nnU-Net, XGBoost, SHAP, Grad-CAM and CUDA
+- **Language and retrieval** · Whisper, Gemini, LangChain, embeddings, Milvus and Weaviate
+- **Web and APIs** · React, Next.js, Node.js, Express, FastAPI, Flask, .NET and WebSockets
+- **Data and delivery** · PostgreSQL, SQLite, MongoDB, Firebase, Docker, GitHub Actions, pytest and Vercel
+- **Hardware** · Arduino, ESP32, I²C, RFID, GPS and KiCad
+
+[Skills with project examples](https://akhil-696-portfolio.vercel.app/#engineering) · [LeetCode](https://leetcode.com/u/AKHIL_S_696/) · [HackerRank](https://www.hackerrank.com/profile/akhilsenthil696)
+
+## Experience
+
+<a href="https://akhil-696-portfolio.vercel.app/#experience"><img src="./assets/career.svg" width="100%" alt="From the ShadowFox internship to ACM COMPUTE"></a>
+
+- **[ACM COMPUTE 2026](https://www.amrita.edu/events/acm-compute-2026-ninth-annual-conference-on-computing-education/)** · Helped coordinate guest arrivals, transport and sponsor materials for the computing education conference at Amrita.
+- **[Infosys Springboard](https://github.com/Akhils696/Price-Pilot-AI#22-contributors)** · Solution architect, lead engineer and ML developer on the PricePilot AI team project.
+- **[ShadowFox](https://github.com/Akhils696/ShadowFox)** · Python development intern, May 2025. Built a Hangman game and a web scraper.
 ## Research and experiments
+
+<a href="https://akhil-696-portfolio.vercel.app/#research"><img src="./assets/research.svg" width="100%" alt="Research notes on experimental imaging, segmentation and field work"></a>
 
 ### [Measuring spray droplets](https://github.com/Akhils696/sam3-cnn-shap-droplet-pipeline)
 
@@ -86,25 +115,15 @@ I compared six models for predicting sound pressure. A neural network trained on
 
 Our team used community conversations and participatory rural appraisal to examine how households obtain drinking water and what they spend on outside suppliers. I co-authored the [SSRN working paper](https://doi.org/10.2139/ssrn.5678442) and presented the work at ICSRF 2025.
 
-## Experience and achievements
+## Achievements
 
-- **[ACM COMPUTE 2026](https://www.amrita.edu/events/acm-compute-2026-ninth-annual-conference-on-computing-education/)** · Helped coordinate guest arrivals, transport and sponsor materials for the computing education conference at Amrita.
-- **[Infosys Springboard](https://github.com/Akhils696/Price-Pilot-AI#22-contributors)** · Solution architect, lead engineer and ML developer on the PricePilot AI team project.
-- **[ShadowFox](https://github.com/Akhils696/ShadowFox)** · Python development intern, May 2025. Built a Hangman game and a web scraper.
+<a href="https://akhil-696-portfolio.vercel.app/#achievements"><img src="./assets/honors.svg" width="100%" alt="Academic record and four open hackathons"></a>
+
 - **[B.Tech in Computer Science and Engineering](https://akhil-696-portfolio.vercel.app/#achievements)** · Amrita, 2024–2028 (expected). CGPA 8.3/10.
 - **Four open hackathons** · Team prototypes include Smart Offer for the Willovate Hackathon. [SIH 2024 presentation](https://github.com/Akhils696/HACTIVATORS/blob/main/SIH2024_HACTIVATORS.pptx) · [Algorithm practice](https://github.com/Akhils696/Leet-Code)
 
-## Technical skills
+## Contact
 
-- **Languages** · Python, TypeScript, JavaScript, C#, Java, C, Embedded C and shell scripting
-- **Machine learning** · PyTorch, OpenCV, SAM3, nnU-Net, XGBoost, SHAP, Grad-CAM and CUDA
-- **Language and retrieval** · Whisper, Gemini, LangChain, embeddings, Milvus and Weaviate
-- **Web and APIs** · React, Next.js, Node.js, Express, FastAPI, Flask, .NET and WebSockets
-- **Data and delivery** · PostgreSQL, SQLite, MongoDB, Firebase, Docker, GitHub Actions, pytest and Vercel
-- **Hardware** · Arduino, ESP32, I²C, RFID, GPS and KiCad
-
-[Skills with project examples](https://akhil-696-portfolio.vercel.app/#engineering) · [LeetCode](https://leetcode.com/u/AKHIL_S_696/) · [HackerRank](https://www.hackerrank.com/profile/akhilsenthil696)
-
----
+<a href="https://akhil-696-portfolio.vercel.app/#contact"><img src="./assets/contact.svg" width="100%" alt="Open the portfolio contact form"></a>
 
 **Working on a similar problem?** [Email me](mailto:akhilsenthil696@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/akhil-senthil-430b6a317).

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180">
+<title>From the ShadowFox internship to ACM COMPUTE</title>
+<style>
+ text{fill:#102341;font:600 22px Arial,sans-serif}
+ .headline{font:bold 37px Arial,sans-serif;letter-spacing:-1.6px}
+ @media(prefers-reduced-motion:no-preference){.climb{animation:hike 3.5s ease both}}
+ @keyframes hike{from{stroke-dashoffset:1}}
+</style>
+<defs><clipPath id="panel"><rect width="720" height="180" rx="18"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect width="720" height="180" fill="#ebf2fa"/>
+<path fill="#abc8ee" d="M284 180 429 63 530 146 612 80 720 170V180Z"/>
+<path fill="#315e9d" d="M366 180 445 129 492 151 613 42 720 139V180Z"/>
+<path fill="#133267" d="M432 180 529 146 613 42 584 154 720 92V180Z"/>
+<path d="M613 42V9l35 11-35 10" stroke="#fd561c" fill="#fd561c" stroke-width="3"/>
+<path d="M384 165Q411 126 463 145T531 119T613 42" pathLength="1" stroke-dasharray="1" class="climb" stroke="#ff6f2b" stroke-width="5" fill="none"/>
+<circle cx="384" cy="165" r="7" stroke="#fd5818" fill="white" stroke-width="4"/><circle cx="463" cy="145" r="7" stroke="#fd5818" fill="white" stroke-width="4"/><circle cx="531" cy="119" r="7" stroke="#fd5818" fill="white" stroke-width="4"/><circle cx="613" cy="42" r="7" stroke="#fd5818" fill="white" stroke-width="4"/>
+<path d="M30 51h34" stroke="#fa6428" stroke-width="4"/>
+<text x="78" y="58">Experience</text>
+<text class="headline" x="28" y="116">2025 – 2026</text>
+</g>
+</svg>

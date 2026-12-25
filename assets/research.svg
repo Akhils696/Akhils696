@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180">
+<title>Research notes on experimental imaging, segmentation and field work</title>
+<style>
+ text{fill:#ebf2fa;font:600 22px Arial,sans-serif}
+ .headline{font:bold 37px Arial,sans-serif;letter-spacing:-1.6px}
+ @media(prefers-reduced-motion:no-preference){.scan{animation:scan 4s ease-in-out}}
+ @keyframes scan{25%{transform:translateY(-70px)}75%{transform:translateY(70px)}}
+</style>
+<defs><clipPath id="panel"><rect width="720" height="180" rx="18"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect width="720" height="180" fill="#10294e"/>
+<defs><clipPath id="lens"><circle cx="562" cy="90" r="77"/></clipPath></defs>
+<circle cx="562" cy="90" r="84" fill="none" stroke="#afcfff" stroke-dasharray="2 5" stroke-width="4"/>
+<g clip-path="url(#lens)"><rect x="480" width="170" height="180" fill="#194583"/>
+<circle cx="480" cy="12" r="3" fill="#3367a9" stroke="#aedfff"/><circle cx="547" cy="55" r="10" fill="#3367a9" stroke="#aedfff"/><circle cx="614" cy="98" r="7" fill="#3367a9" stroke="#aedfff"/><circle cx="526" cy="141" r="4" fill="#3367a9" stroke="#aedfff"/><circle cx="593" cy="29" r="11" fill="#3367a9" stroke="#aedfff"/><circle cx="505" cy="72" r="8" fill="#3367a9" stroke="#aedfff"/><circle cx="572" cy="115" r="5" fill="#3367a9" stroke="#aedfff"/><circle cx="484" cy="158" r="12" fill="#3367a9" stroke="#aedfff"/><circle cx="551" cy="46" r="9" fill="#3367a9" stroke="#aedfff"/><circle cx="618" cy="89" r="6" fill="#3367a9" stroke="#aedfff"/><circle cx="530" cy="132" r="3" fill="#3367a9" stroke="#aedfff"/><circle cx="597" cy="20" r="10" fill="#3367a9" stroke="#aedfff"/><circle cx="509" cy="63" r="7" fill="#3367a9" stroke="#aedfff"/><circle cx="576" cy="106" r="4" fill="#3367a9" stroke="#aedfff"/><circle cx="488" cy="149" r="11" fill="#3367a9" stroke="#aedfff"/><circle cx="555" cy="37" r="8" fill="#3367a9" stroke="#aedfff"/><circle cx="622" cy="80" r="5" fill="#3367a9" stroke="#aedfff"/><circle cx="534" cy="123" r="12" fill="#3367a9" stroke="#aedfff"/><circle cx="601" cy="166" r="9" fill="#3367a9" stroke="#aedfff"/><circle cx="513" cy="54" r="6" fill="#3367a9" stroke="#aedfff"/><circle cx="580" cy="97" r="3" fill="#3367a9" stroke="#aedfff"/><circle cx="492" cy="140" r="10" fill="#3367a9" stroke="#aedfff"/><circle cx="559" cy="28" r="7" fill="#3367a9" stroke="#aedfff"/><circle cx="626" cy="71" r="4" fill="#3367a9" stroke="#aedfff"/><circle cx="538" cy="114" r="11" fill="#3367a9" stroke="#aedfff"/><circle cx="605" cy="157" r="8" fill="#3367a9" stroke="#aedfff"/><circle cx="517" cy="45" r="5" fill="#3367a9" stroke="#aedfff"/>
+<path class="scan" d="M470 90H650" stroke="#ff9862" stroke-width="4"/></g>
+<path d="M422 90h75m130 0h75" stroke="#abdfff"/>
+<path d="M30 51h34" stroke="#fa6428" stroke-width="4"/>
+<text x="78" y="58">Research</text>
+<text class="headline" x="28" y="116">Inside the lab</text>
+</g>
+</svg>

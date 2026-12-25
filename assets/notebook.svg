@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180">
+<title>Engineering notebook — embedded systems and experiments</title>
+<style>
+ text{fill:#102341;font:600 22px Arial,sans-serif}
+ .headline{font:bold 37px Arial,sans-serif;letter-spacing:-1.6px}
+ @media(prefers-reduced-motion:no-preference){.wire{animation:connect 2s ease both}.led{animation:blink .7s 2s 3}}
+ @keyframes connect{from{stroke-dashoffset:1}}@keyframes blink{50%{fill:#fff}}
+</style>
+<defs><clipPath id="panel"><rect width="720" height="180" rx="18"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect width="720" height="180" fill="#fff1d9"/>
+<path d="M398 0V180" stroke="#ed895d"/>
+<path stroke="#566a9126" d="M398 10h322"/><path stroke="#566a9126" d="M398 32h322"/><path stroke="#566a9126" d="M398 54h322"/><path stroke="#566a9126" d="M398 76h322"/><path stroke="#566a9126" d="M398 98h322"/><path stroke="#566a9126" d="M398 120h322"/><path stroke="#566a9126" d="M398 142h322"/><path stroke="#566a9126" d="M398 164h322"/>
+<g transform="translate(460 17)" stroke="#214477" fill="none" stroke-width="4">
+<rect rx="9" width="94" height="128" fill="#daebed"/><rect x="26" y="35" width="42" height="48" fill="#244770"/>
+<path d="M15 10v106M79 10v106" stroke-dasharray="4 5" stroke-width="7"/>
+<path class="wire" d="M96 20h65v40h39m-104 47h30V84h74" pathLength="1" stroke-dasharray="1"/>
+<circle cx="203" cy="72" r="17" class="led" fill="#ff712f"/>
+</g>
+<path d="M30 51h34" stroke="#fa6428" stroke-width="4"/>
+<text x="78" y="58">Notebook</text>
+<text class="headline" x="28" y="116">Field notes</text>
+</g>
+</svg>

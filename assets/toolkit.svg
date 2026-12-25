@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180">
+<title>Skills and examples from my repositories</title>
+<style>
+ text{fill:#ebf2fa;font:600 22px Arial,sans-serif}
+ .headline{font:bold 37px Arial,sans-serif;letter-spacing:-1.6px}
+ @media(prefers-reduced-motion:no-preference){.bus{animation:send 2.2s linear 2}}
+ @keyframes send{to{stroke-dashoffset:-120}}
+</style>
+<defs><clipPath id="panel"><rect width="720" height="180" rx="18"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect width="720" height="180" fill="#10294e"/>
+<g stroke="#ff8b50" fill="none" stroke-width="4">
+<path d="M490 35H532Q551 35 551 54V125Q551 145 573 145H616M490 145H532Q551 145 551 126V55Q551 35 573 35H616" stroke-dasharray="9 6" class="bus"/>
+<rect x="412" y="10" width="76" height="50" rx="11" stroke="#99caff" stroke-width="2"/><text x="450" y="43" text-anchor="middle" stroke="none">&lt;/&gt;</text><rect x="412" y="120" width="76" height="50" rx="11" stroke="#99caff" stroke-width="2"/><text x="450" y="153" text-anchor="middle" stroke="none">ML</text><rect x="614" y="10" width="76" height="50" rx="11" stroke="#99caff" stroke-width="2"/><text x="652" y="43" text-anchor="middle" stroke="none">API</text><rect x="614" y="120" width="76" height="50" rx="11" stroke="#99caff" stroke-width="2"/><text x="652" y="153" text-anchor="middle" stroke="none">I/O</text>
+</g>
+<path d="M30 51h34" stroke="#fa6428" stroke-width="4"/>
+<text x="78" y="58">Toolkit</text>
+<text class="headline" x="28" y="116">Code to hardware</text>
+</g>
+</svg>
