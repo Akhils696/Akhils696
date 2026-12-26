@@ -1,7 +1,7 @@
 <a href="https://akhil-696-portfolio.vercel.app/">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/summit-mobile.svg">
-    <img src="./assets/summit.svg" width="100%" alt="Akhil Senthil — AI/ML Researcher &amp; Full-Stack Developer">
+    <img src="./assets/summit.svg" width="100%" alt="Akhil Senthil — CSE Student, AI/ML Researcher &amp; Full-Stack Developer">
   </picture>
 </a>
 
@@ -12,7 +12,7 @@
   <a href="mailto:akhilsenthil696@gmail.com">Email</a>
 </p>
 
-I’m **Akhil**, a computer science undergraduate at Amrita Vishwa Vidyapeetham in Coimbatore, India. I build machine learning tools and the software around them. In the lab and on the web, I keep asking the same question. **How can someone tell when a model is wrong?**
+I’m **Akhil**, a **Computer Science and Engineering (CSE) student** at Amrita Vishwa Vidyapeetham in Coimbatore, India. I build software that helps people check a model’s decisions, from measuring spray droplets to reviewing sensitive documents.
 
 I’m open to **AI/ML and software engineering internships** and research collaborations. [Get in touch](mailto:akhilsenthil696@gmail.com).
 
