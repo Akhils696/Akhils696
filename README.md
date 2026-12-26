@@ -19,11 +19,11 @@ I’m open to **AI/ML and software engineering internships** and research collab
 ## On GitHub
 
 <!-- activity:start -->
-<a href="https://github.com/Akhils696?tab=repositories"><picture><source media="(max-width: 600px)" srcset="./assets/activity-mobile.svg"><img src="./assets/activity.svg" width="100%" alt="964 contributions from 2025-12-21 to 2026-12-25. 21 public repositories, 647 indexed commits and 30 merged pull requests."></picture></a>
+<a href="https://github.com/Akhils696?tab=repositories"><picture><source media="(max-width: 600px)" srcset="./assets/activity-mobile.svg"><img src="./assets/activity.svg" width="100%" alt="970 contributions from 2025-12-21 to 2026-12-26. 21 public repositories, 649 indexed commits and 30 merged pull requests."></picture></a>
 
-Updated **2026-12-25 UTC** · [21 public repositories](https://github.com/Akhils696?tab=repositories) including 1 fork. The most common primary languages are Python (9) and TypeScript (4).
+Updated **2026-12-26 UTC** · [21 public repositories](https://github.com/Akhils696?tab=repositories) including 1 fork. The most common primary languages are Python (9) and TypeScript (4).
 
-GitHub has indexed [647 commits I authored in my public repositories](https://github.com/search?q=author%3AAkhils696+user%3AAkhils696+is%3Apublic&type=commits). I’ve also had [30 public pull requests merged](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AAkhils696+is%3Apublic&type=pullrequests). The calendar covers the past year of GitHub contributions across repositories.
+GitHub has indexed [649 commits I authored in my public repositories](https://github.com/search?q=author%3AAkhils696+user%3AAkhils696+is%3Apublic&type=commits). I’ve also had [30 public pull requests merged](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AAkhils696+is%3Apublic&type=pullrequests). The calendar covers the past year of GitHub contributions across repositories.
 <!-- activity:end -->
 
 I joined GitHub in June 2024. Here are a few changes I contributed to other teams.
