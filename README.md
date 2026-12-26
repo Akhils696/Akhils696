@@ -56,7 +56,7 @@ When two people try to book the last slot, a version check catches the stale wri
 
 ## Engineering notebook
 
-<a href="https://akhil-696-portfolio.vercel.app/#experiments"><img src="./assets/notebook.svg" width="100%" alt="Simulated shake signal from the MPU6050 sensor to the ESP32 and LED. Open the interactive demo."></a>
+<a href="https://akhil-696-portfolio.vercel.app/#experiments"><img src="./assets/motion-board.svg" width="100%" alt="Simulated shake signal from the MPU6050 sensor to the ESP32 and LED. Open the interactive demo."></a>
 
 **[Simulate a shake](https://akhil-696-portfolio.vercel.app/#experiments)** · My ESP32 reads motion from an MPU6050 over I²C. Each shake toggles the LED. Try it in the portfolio to follow the signal from sensor to controller.
 
